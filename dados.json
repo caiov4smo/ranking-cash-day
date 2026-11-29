@@ -16,24 +16,24 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Sacon Baseggio & Co",
     "destaque_mes": "V4 Company AF & Co",
-    "recebido": 3081297.27,
+    "recebido": 3081297.270000001,
     "provisionado": 3440052.13,
-    "realizado": 0.8957123768935443,
-    "dif": 358754.85999999987,
+    "realizado": 0.8957123768935447,
+    "dif": 358754.85999999894,
     "meta_hoje": 3265934.33,
-    "realizado_hoje": 0.9434657769129118
+    "realizado_hoje": 0.943465776912912
   },
   {
     "rank": 3,
     "regional": "MG1",
     "destaque_hoje": "V4 Company Sousa Ferraz & Co.",
     "destaque_mes": "V4 Company Sousa Ferraz & Co.",
-    "recebido": 3006372.9600000004,
+    "recebido": 3006372.960000001,
     "provisionado": 3358291.6,
-    "realizado": 0.8952090283047489,
-    "dif": 351918.63999999966,
+    "realizado": 0.895209028304749,
+    "dif": 351918.6399999992,
     "meta_hoje": 3198470.63,
-    "realizado_hoje": 0.939940774131792
+    "realizado_hoje": 0.9399407741317922
   },
   {
     "rank": 4,
@@ -52,24 +52,24 @@
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 1761172.2699999998,
+    "recebido": 1761172.2699999993,
     "provisionado": 2108540.92,
-    "realizado": 0.835256386677096,
-    "dif": 347368.65000000014,
+    "realizado": 0.8352563866770958,
+    "dif": 347368.6500000006,
     "meta_hoje": 2102807.97,
-    "realizado_hoje": 0.8375335718363287
+    "realizado_hoje": 0.8375335718363285
   },
   {
     "rank": 6,
     "regional": "SP1",
     "destaque_hoje": "V4 Company Amaral & Associados",
     "destaque_mes": "V4 Company Borges & Co.",
-    "recebido": 4140941.469999997,
+    "recebido": 4140941.4699999983,
     "provisionado": 4974052.46,
-    "realizado": 0.8325086040608419,
-    "dif": 833110.990000003,
+    "realizado": 0.8325086040608423,
+    "dif": 833110.9900000016,
     "meta_hoje": 4619144.81,
-    "realizado_hoje": 0.8964736201894474
+    "realizado_hoje": 0.8964736201894478
   },
   {
     "rank": 7,
@@ -100,47 +100,47 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 723167.7699999999,
+    "recebido": 723167.7700000003,
     "provisionado": 934463.23,
-    "realizado": 0.7738857418712985,
-    "dif": 211295.46000000008,
+    "realizado": 0.773885741871299,
+    "dif": 211295.45999999973,
     "meta_hoje": 833120.56,
-    "realizado_hoje": 0.8680229545649429
+    "realizado_hoje": 0.8680229545649434
   },
   {
     "rank": 10,
     "regional": "MG2",
     "destaque_hoje": "V4 Company Sepulvida & Co.",
     "destaque_mes": "V4 Company Menezes & Co.",
-    "recebido": 964579.29,
+    "recebido": 964579.2899999998,
     "provisionado": 1249368.91,
-    "realizado": 0.7720532200533149,
-    "dif": 284789.6199999999,
+    "realizado": 0.7720532200533147,
+    "dif": 284789.6200000001,
     "meta_hoje": 1210148.32,
-    "realizado_hoje": 0.7970752626421859
+    "realizado_hoje": 0.7970752626421856
   },
   {
     "rank": 11,
     "regional": "SC",
     "destaque_hoje": "V4 Company JLL Roque & Associados",
     "destaque_mes": "V4 Company Rodrigues Menezes & Associados",
-    "recebido": 2409364.310000001,
+    "recebido": 2409364.31,
     "provisionado": 3260364.57,
-    "realizado": 0.7389861649735695,
-    "dif": 851000.2599999988,
+    "realizado": 0.7389861649735693,
+    "dif": 851000.2599999998,
     "meta_hoje": 3111415.14,
-    "realizado_hoje": 0.7743628547105421
+    "realizado_hoje": 0.7743628547105418
   },
   {
     "rank": 12,
     "regional": "SP3",
     "destaque_hoje": "V4 Company RB & Co.",
     "destaque_mes": "V4 Company RB & Co.",
-    "recebido": 2232918.1399999987,
+    "recebido": 2232918.1399999997,
     "provisionado": 3121083.44,
-    "realizado": 0.7154304532146691,
-    "dif": 888165.3000000012,
+    "realizado": 0.7154304532146695,
+    "dif": 888165.3000000003,
     "meta_hoje": 3011654.88,
-    "realizado_hoje": 0.7414256377211451
+    "realizado_hoje": 0.7414256377211454
   }
 ]
