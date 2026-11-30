@@ -16,48 +16,48 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company AF & Co",
     "destaque_mes": "V4 Company AF & Co",
-    "recebido": 3081297.27,
+    "recebido": 3081297.269999999,
     "provisionado": 3436171.19,
-    "realizado": 0.8967240278852346,
-    "dif": 354873.9199999999,
+    "realizado": 0.8967240278852344,
+    "dif": 354873.92000000086,
     "meta_hoje": 3436171.19,
-    "realizado_hoje": 0.8967240278852346
+    "realizado_hoje": 0.8967240278852344
   },
   {
     "rank": 3,
     "regional": "MG1",
     "destaque_hoje": "V4 Company Sousa Ferraz & Co.",
     "destaque_mes": "V4 Company Sousa Ferraz & Co.",
-    "recebido": 3006372.9600000004,
+    "recebido": 3006372.960000001,
     "provisionado": 3358732.14,
-    "realizado": 0.8950916103717638,
-    "dif": 352359.1799999997,
+    "realizado": 0.8950916103717639,
+    "dif": 352359.17999999924,
     "meta_hoje": 3358732.14,
-    "realizado_hoje": 0.8950916103717638
+    "realizado_hoje": 0.8950916103717639
   },
   {
     "rank": 4,
     "regional": "RJ",
     "destaque_hoje": "V4 Company Franzner & Co.",
     "destaque_mes": "V4 Company Franzner & Co.",
-    "recebido": 1552080.0499999998,
+    "recebido": 1552080.0500000003,
     "provisionado": 1830002.33,
-    "realizado": 0.8481300950037587,
-    "dif": 277922.28000000026,
+    "realizado": 0.8481300950037589,
+    "dif": 277922.2799999998,
     "meta_hoje": 1830002.33,
-    "realizado_hoje": 0.8481300950037587
+    "realizado_hoje": 0.8481300950037589
   },
   {
     "rank": 5,
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 1761172.2699999998,
+    "recebido": 1761172.2699999993,
     "provisionado": 2108817.52,
-    "realizado": 0.83514683148118,
-    "dif": 347645.25000000023,
+    "realizado": 0.8351468314811797,
+    "dif": 347645.2500000007,
     "meta_hoje": 2108817.52,
-    "realizado_hoje": 0.83514683148118
+    "realizado_hoje": 0.8351468314811797
   },
   {
     "rank": 6,
@@ -88,48 +88,48 @@
     "regional": "NE",
     "destaque_hoje": "V4 Company Torque & Co",
     "destaque_mes": "V4 Company Torque & Co",
-    "recebido": 2555819.7399999993,
+    "recebido": 2555819.74,
     "provisionado": 3111037.73,
-    "realizado": 0.8215328651767908,
-    "dif": 555217.9900000007,
+    "realizado": 0.8215328651767911,
+    "dif": 555217.9899999998,
     "meta_hoje": 3111037.73,
-    "realizado_hoje": 0.8215328651767908
+    "realizado_hoje": 0.8215328651767911
   },
   {
     "rank": 9,
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 723167.7699999998,
+    "recebido": 723167.77,
     "provisionado": 934585.82,
-    "realizado": 0.7737842309655413,
-    "dif": 211418.05000000016,
+    "realizado": 0.7737842309655416,
+    "dif": 211418.04999999993,
     "meta_hoje": 934585.82,
-    "realizado_hoje": 0.7737842309655413
+    "realizado_hoje": 0.7737842309655416
   },
   {
     "rank": 10,
     "regional": "MG2",
     "destaque_hoje": "V4 Company Menezes & Co.",
     "destaque_mes": "V4 Company Menezes & Co.",
-    "recebido": 964579.2899999999,
+    "recebido": 964579.2899999998,
     "provisionado": 1249532.81,
-    "realizado": 0.7719519505854351,
-    "dif": 284953.52000000014,
+    "realizado": 0.771951950585435,
+    "dif": 284953.52000000025,
     "meta_hoje": 1249532.81,
-    "realizado_hoje": 0.7719519505854351
+    "realizado_hoje": 0.771951950585435
   },
   {
     "rank": 11,
     "regional": "SC",
     "destaque_hoje": "V4 Company Rodrigues Menezes & Associados",
     "destaque_mes": "V4 Company Rodrigues Menezes & Associados",
-    "recebido": 2409364.3100000005,
+    "recebido": 2409364.31,
     "provisionado": 3260792.27,
-    "realizado": 0.7388892362652714,
-    "dif": 851427.9599999995,
+    "realizado": 0.7388892362652713,
+    "dif": 851427.96,
     "meta_hoje": 3260792.27,
-    "realizado_hoje": 0.7388892362652714
+    "realizado_hoje": 0.7388892362652713
   },
   {
     "rank": 12,
