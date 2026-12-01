@@ -16,12 +16,12 @@
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 2203019.129999999,
+    "recebido": 2203019.13,
     "provisionado": 2237299.81,
-    "realizado": 0.9846776548021067,
-    "dif": 34280.6800000011,
+    "realizado": 0.9846776548021071,
+    "dif": 34280.68000000017,
     "meta_hoje": 2237299.81,
-    "realizado_hoje": 0.9846776548021067
+    "realizado_hoje": 0.9846776548021071
   },
   {
     "rank": 3,
@@ -40,60 +40,60 @@
     "regional": "SP1",
     "destaque_hoje": "V4 Company Romano & Associados",
     "destaque_mes": "V4 Company Romano & Associados",
-    "recebido": 4982702.21,
+    "recebido": 4982702.209999998,
     "provisionado": 5241225.37,
-    "realizado": 0.9506750536850126,
-    "dif": 258523.16000000015,
+    "realizado": 0.9506750536850123,
+    "dif": 258523.160000002,
     "meta_hoje": 5241225.37,
-    "realizado_hoje": 0.9506750536850126
+    "realizado_hoje": 0.9506750536850123
   },
   {
     "rank": 5,
     "regional": "RS",
     "destaque_hoje": "V4 Company AF & Co",
     "destaque_mes": "V4 Company AF & Co",
-    "recebido": 3408433.9700000007,
+    "recebido": 3408433.969999999,
     "provisionado": 3609719.78,
-    "realizado": 0.9442378294527896,
-    "dif": 201285.80999999912,
+    "realizado": 0.944237829452789,
+    "dif": 201285.810000001,
     "meta_hoje": 3609719.78,
-    "realizado_hoje": 0.9442378294527896
+    "realizado_hoje": 0.944237829452789
   },
   {
     "rank": 6,
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 888682.1400000001,
+    "recebido": 888682.14,
     "provisionado": 944849.76,
-    "realizado": 0.940553914095295,
-    "dif": 56167.61999999988,
+    "realizado": 0.9405539140952949,
+    "dif": 56167.619999999995,
     "meta_hoje": 944849.76,
-    "realizado_hoje": 0.940553914095295
+    "realizado_hoje": 0.9405539140952949
   },
   {
     "rank": 7,
     "regional": "RJ",
     "destaque_hoje": "V4 Company Franzner & Co.",
     "destaque_mes": "V4 Company Franzner & Co.",
-    "recebido": 1667949.7500000005,
+    "recebido": 1667949.7499999993,
     "provisionado": 1811281.83,
-    "realizado": 0.9208670469575684,
-    "dif": 143332.0799999996,
+    "realizado": 0.9208670469575677,
+    "dif": 143332.08000000077,
     "meta_hoje": 1811281.83,
-    "realizado_hoje": 0.9208670469575684
+    "realizado_hoje": 0.9208670469575677
   },
   {
     "rank": 8,
     "regional": "SC",
     "destaque_hoje": "V4 Company Kuerten Ávila & Associados",
     "destaque_mes": "V4 Company Kuerten Ávila & Associados",
-    "recebido": 2607353.6099999994,
+    "recebido": 2607353.6100000003,
     "provisionado": 2863572.52,
-    "realizado": 0.910524735025743,
-    "dif": 256218.91000000061,
+    "realizado": 0.9105247350257434,
+    "dif": 256218.90999999968,
     "meta_hoje": 2863572.52,
-    "realizado_hoje": 0.910524735025743
+    "realizado_hoje": 0.9105247350257434
   },
   {
     "rank": 9,
@@ -112,24 +112,24 @@
     "regional": "NE",
     "destaque_hoje": "V4 Company Torque & Co",
     "destaque_mes": "V4 Company Torque & Co",
-    "recebido": 2698866.759999998,
+    "recebido": 2698866.759999999,
     "provisionado": 3138125.69,
-    "realizado": 0.860025068020777,
-    "dif": 439258.93000000203,
+    "realizado": 0.8600250680207774,
+    "dif": 439258.9300000011,
     "meta_hoje": 3138125.69,
-    "realizado_hoje": 0.860025068020777
+    "realizado_hoje": 0.8600250680207774
   },
   {
     "rank": 11,
     "regional": "MG2",
     "destaque_hoje": "V4 Company Menezes & Co.",
     "destaque_mes": "V4 Company Menezes & Co.",
-    "recebido": 1018955.9900000002,
+    "recebido": 1018955.99,
     "provisionado": 1192543.76,
-    "realizado": 0.8544390773551155,
-    "dif": 173587.7699999998,
+    "realizado": 0.8544390773551153,
+    "dif": 173587.77000000002,
     "meta_hoje": 1192543.76,
-    "realizado_hoje": 0.8544390773551155
+    "realizado_hoje": 0.8544390773551153
   },
   {
     "rank": 12,
