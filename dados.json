@@ -4,48 +4,48 @@
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 2200019.1300000004,
+    "recebido": 2200019.13,
     "provisionado": 2253291.71,
-    "realizado": 0.9763578857705913,
-    "dif": 53272.57999999961,
+    "realizado": 0.9763578857705911,
+    "dif": 53272.580000000075,
     "meta_hoje": 2253291.71,
-    "realizado_hoje": 0.9763578857705913
+    "realizado_hoje": 0.9763578857705911
   },
   {
     "rank": 2,
     "regional": "SP1",
     "destaque_hoje": "V4 Company Amaral & Associados",
     "destaque_mes": "V4 Company Amaral & Associados",
-    "recebido": 4125558.9799999963,
+    "recebido": 4125558.9799999967,
     "provisionado": 4357160.51,
-    "realizado": 0.9468457658448751,
-    "dif": 231601.53000000352,
+    "realizado": 0.9468457658448752,
+    "dif": 231601.53000000305,
     "meta_hoje": 4357160.51,
-    "realizado_hoje": 0.9468457658448751
+    "realizado_hoje": 0.9468457658448752
   },
   {
     "rank": 3,
     "regional": "MG1",
     "destaque_hoje": "V4 Company Campos Ramaldes & Co.",
     "destaque_mes": "V4 Company Campos Ramaldes & Co.",
-    "recebido": 2938867.480000001,
+    "recebido": 2938867.4800000014,
     "provisionado": 3152169.04,
-    "realizado": 0.9323318142862037,
-    "dif": 213301.55999999912,
+    "realizado": 0.9323318142862038,
+    "dif": 213301.55999999866,
     "meta_hoje": 3152169.04,
-    "realizado_hoje": 0.9323318142862037
+    "realizado_hoje": 0.9323318142862038
   },
   {
     "rank": 4,
     "regional": "RS",
     "destaque_hoje": "V4 Company AF & Co",
     "destaque_mes": "V4 Company AF & Co",
-    "recebido": 3411453.7299999995,
+    "recebido": 3411453.7300000004,
     "provisionado": 3664306.77,
-    "realizado": 0.930995668247503,
-    "dif": 252853.0400000005,
+    "realizado": 0.9309956682475033,
+    "dif": 252853.03999999957,
     "meta_hoje": 3664306.77,
-    "realizado_hoje": 0.930995668247503
+    "realizado_hoje": 0.9309956682475033
   },
   {
     "rank": 5,
@@ -64,36 +64,36 @@
     "regional": "RJ",
     "destaque_hoje": "V4 Company Franzner & Co.",
     "destaque_mes": "V4 Company Franzner & Co.",
-    "recebido": 1669168.4599999997,
+    "recebido": 1669168.46,
     "provisionado": 1815184.94,
-    "realizado": 0.9195583453882114,
-    "dif": 146016.4800000002,
+    "realizado": 0.9195583453882116,
+    "dif": 146016.47999999998,
     "meta_hoje": 1815184.94,
-    "realizado_hoje": 0.9195583453882114
+    "realizado_hoje": 0.9195583453882116
   },
   {
     "rank": 7,
     "regional": "NE",
     "destaque_hoje": "V4 Company Torque & Co",
     "destaque_mes": "V4 Company Torque & Co",
-    "recebido": 2388299.73,
+    "recebido": 2388299.729999999,
     "provisionado": 2620504.94,
-    "realizado": 0.911389134797815,
-    "dif": 232205.20999999996,
+    "realizado": 0.9113891347978146,
+    "dif": 232205.2100000009,
     "meta_hoje": 2620504.94,
-    "realizado_hoje": 0.911389134797815
+    "realizado_hoje": 0.9113891347978146
   },
   {
     "rank": 8,
     "regional": "SC",
     "destaque_hoje": "V4 Company Kuerten Ávila & Associados",
     "destaque_mes": "V4 Company Kuerten Ávila & Associados",
-    "recebido": 2459965.8800000004,
+    "recebido": 2459965.880000001,
     "provisionado": 2702119.6,
-    "realizado": 0.9103837890817269,
-    "dif": 242153.71999999974,
+    "realizado": 0.9103837890817271,
+    "dif": 242153.71999999927,
     "meta_hoje": 2702119.6,
-    "realizado_hoje": 0.9103837890817269
+    "realizado_hoje": 0.9103837890817271
   },
   {
     "rank": 9,
@@ -124,11 +124,11 @@
     "regional": "SP3",
     "destaque_hoje": "V4 Company RB & Co.",
     "destaque_mes": "V4 Company RB & Co.",
-    "recebido": 2588066.2399999998,
+    "recebido": 2588066.24,
     "provisionado": 3118393.57,
-    "realizado": 0.8299357287348434,
-    "dif": 530327.3300000001,
+    "realizado": 0.8299357287348436,
+    "dif": 530327.3299999996,
     "meta_hoje": 3118393.57,
-    "realizado_hoje": 0.8299357287348434
+    "realizado_hoje": 0.8299357287348436
   }
 ]
