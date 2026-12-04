@@ -4,48 +4,48 @@
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 2200019.129999999,
+    "recebido": 2200019.1299999994,
     "provisionado": 2252798.49,
-    "realizado": 0.9765716462283313,
-    "dif": 52779.36000000127,
+    "realizado": 0.9765716462283314,
+    "dif": 52779.3600000008,
     "meta_hoje": 2252798.49,
-    "realizado_hoje": 0.9765716462283313
+    "realizado_hoje": 0.9765716462283314
   },
   {
     "rank": 2,
     "regional": "SP1",
     "destaque_hoje": "V4 Company Borges & Co.",
     "destaque_mes": "V4 Company Borges & Co.",
-    "recebido": 4125558.9799999986,
+    "recebido": 4125558.979999998,
     "provisionado": 4342423.11,
-    "realizado": 0.9500591894187848,
-    "dif": 216864.13000000175,
+    "realizado": 0.9500591894187846,
+    "dif": 216864.13000000222,
     "meta_hoje": 4342423.11,
-    "realizado_hoje": 0.9500591894187848
+    "realizado_hoje": 0.9500591894187846
   },
   {
     "rank": 3,
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 907012.5900000001,
+    "recebido": 907012.59,
     "provisionado": 966655.47,
-    "realizado": 0.9382997543064646,
-    "dif": 59642.87999999989,
+    "realizado": 0.9382997543064645,
+    "dif": 59642.880000000005,
     "meta_hoje": 966655.47,
-    "realizado_hoje": 0.9382997543064646
+    "realizado_hoje": 0.9382997543064645
   },
   {
     "rank": 4,
     "regional": "MG1",
     "destaque_hoje": "V4 Company Campos Ramaldes & Co.",
     "destaque_mes": "V4 Company Campos Ramaldes & Co.",
-    "recebido": 2938867.480000001,
+    "recebido": 2938867.48,
     "provisionado": 3166086.64,
-    "realizado": 0.9282334358354769,
-    "dif": 227219.15999999922,
+    "realizado": 0.9282334358354767,
+    "dif": 227219.16000000015,
     "meta_hoje": 3166086.64,
-    "realizado_hoje": 0.9282334358354769
+    "realizado_hoje": 0.9282334358354767
   },
   {
     "rank": 5,
@@ -64,12 +64,12 @@
     "regional": "RJ",
     "destaque_hoje": "V4 Company Franzner & Co.",
     "destaque_mes": "V4 Company Franzner & Co.",
-    "recebido": 1671949.7499999998,
+    "recebido": 1671949.75,
     "provisionado": 1820994.83,
-    "realizado": 0.9181518379159812,
-    "dif": 149045.0800000003,
+    "realizado": 0.9181518379159813,
+    "dif": 149045.08000000007,
     "meta_hoje": 1820994.83,
-    "realizado_hoje": 0.9181518379159812
+    "realizado_hoje": 0.9181518379159813
   },
   {
     "rank": 7,
@@ -88,36 +88,36 @@
     "regional": "NE",
     "destaque_hoje": "V4 Company Leal Vieira & Co.",
     "destaque_mes": "V4 Company Leal Vieira & Co.",
-    "recebido": 2388299.730000001,
+    "recebido": 2388299.7299999986,
     "provisionado": 2648361.08,
-    "realizado": 0.9018029105004068,
-    "dif": 260061.34999999916,
+    "realizado": 0.901802910500406,
+    "dif": 260061.3500000015,
     "meta_hoje": 2648361.08,
-    "realizado_hoje": 0.9018029105004068
+    "realizado_hoje": 0.901802910500406
   },
   {
     "rank": 9,
     "regional": "PR",
     "destaque_hoje": "V4 Company Kuri & Associados",
     "destaque_mes": "V4 Company Kuri & Associados",
-    "recebido": 628086.88,
+    "recebido": 628086.8800000001,
     "provisionado": 699844.89,
-    "realizado": 0.8974658370371184,
-    "dif": 71758.01000000001,
+    "realizado": 0.8974658370371185,
+    "dif": 71758.0099999999,
     "meta_hoje": 699844.89,
-    "realizado_hoje": 0.8974658370371184
+    "realizado_hoje": 0.8974658370371185
   },
   {
     "rank": 10,
     "regional": "MG2",
     "destaque_hoje": "V4 Company Sepulvida & Co.",
     "destaque_mes": "V4 Company Sepulvida & Co.",
-    "recebido": 942198.5600000003,
+    "recebido": 942198.5599999999,
     "provisionado": 1054929.91,
-    "realizado": 0.8931385403604685,
-    "dif": 112731.34999999963,
+    "realizado": 0.8931385403604681,
+    "dif": 112731.34999999998,
     "meta_hoje": 1054929.91,
-    "realizado_hoje": 0.8931385403604685
+    "realizado_hoje": 0.8931385403604681
   },
   {
     "rank": 11,
