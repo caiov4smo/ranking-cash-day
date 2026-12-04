@@ -52,12 +52,12 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company AF & Co",
     "destaque_mes": "V4 Company AF & Co",
-    "recebido": 3411453.7299999986,
+    "recebido": 3411453.729999999,
     "provisionado": 3676411.25,
-    "realizado": 0.9279303913565161,
-    "dif": 264957.5200000014,
+    "realizado": 0.9279303913565162,
+    "dif": 264957.52000000095,
     "meta_hoje": 3676411.25,
-    "realizado_hoje": 0.9279303913565161
+    "realizado_hoje": 0.9279303913565162
   },
   {
     "rank": 6,
@@ -76,24 +76,24 @@
     "regional": "SC",
     "destaque_hoje": "V4 Company Kuerten Ávila & Associados",
     "destaque_mes": "V4 Company Kuerten Ávila & Associados",
-    "recebido": 2473563.4100000006,
+    "recebido": 2473563.41,
     "provisionado": 2709206.15,
-    "realizado": 0.9130214804805462,
-    "dif": 235642.7399999993,
+    "realizado": 0.913021480480546,
+    "dif": 235642.73999999976,
     "meta_hoje": 2709206.15,
-    "realizado_hoje": 0.9130214804805462
+    "realizado_hoje": 0.913021480480546
   },
   {
     "rank": 8,
     "regional": "NE",
     "destaque_hoje": "V4 Company Leal Vieira & Co.",
     "destaque_mes": "V4 Company Leal Vieira & Co.",
-    "recebido": 2388299.73,
+    "recebido": 2388299.7299999986,
     "provisionado": 2648361.08,
-    "realizado": 0.9018029105004065,
-    "dif": 260061.3500000001,
+    "realizado": 0.901802910500406,
+    "dif": 260061.3500000015,
     "meta_hoje": 2648361.08,
-    "realizado_hoje": 0.9018029105004065
+    "realizado_hoje": 0.901802910500406
   },
   {
     "rank": 9,
