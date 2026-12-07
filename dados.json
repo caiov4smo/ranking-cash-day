@@ -16,12 +16,12 @@
     "regional": "SP3",
     "destaque_hoje": "V4 Company Assis & Co",
     "destaque_mes": "V4 Company Assis & Co",
-    "recebido": 471474.63000000006,
+    "recebido": 471474.63,
     "provisionado": 3318629.48,
     "realizado": 0.14206907786523973,
     "dif": 2847154.85,
     "meta_hoje": 851577.2,
-    "realizado_hoje": 0.5536487238033148
+    "realizado_hoje": 0.5536487238033146
   },
   {
     "rank": 3,
@@ -52,24 +52,24 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 416880.95999999985,
+    "recebido": 416880.95999999996,
     "provisionado": 3486793.81,
-    "realizado": 0.11955996904789729,
+    "realizado": 0.11955996904789731,
     "dif": 3069912.85,
     "meta_hoje": 735865.92,
-    "realizado_hoje": 0.5665175525454418
+    "realizado_hoje": 0.5665175525454419
   },
   {
     "rank": 6,
     "regional": "MG1",
     "destaque_hoje": "V4 Company Almeida & Associados",
     "destaque_mes": "V4 Company SBF & Co",
-    "recebido": 396657.8300000001,
+    "recebido": 396657.83,
     "provisionado": 3383085.02,
-    "realizado": 0.11724737263623368,
+    "realizado": 0.11724737263623367,
     "dif": 2986427.19,
     "meta_hoje": 698502.48,
-    "realizado_hoje": 0.5678688928921198
+    "realizado_hoje": 0.5678688928921197
   },
   {
     "rank": 7,
@@ -88,12 +88,12 @@
     "regional": "SP1",
     "destaque_hoje": "ROSOLEM VERONEZE & CORDEIRO ASSESSORIA DE MARKETING LTDA",
     "destaque_mes": "V4 Company Ferreira Dias & Co",
-    "recebido": 451732.07999999996,
+    "recebido": 451732.08,
     "provisionado": 4594731.79,
-    "realizado": 0.09831522287833039,
+    "realizado": 0.0983152228783304,
     "dif": 4142999.71,
     "meta_hoje": 931227.15,
-    "realizado_hoje": 0.48509333088065565
+    "realizado_hoje": 0.4850933308806557
   },
   {
     "rank": 9,
