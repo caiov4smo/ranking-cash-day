@@ -16,12 +16,12 @@
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 230252.03000000003,
+    "recebido": 230252.03000000006,
     "provisionado": 1788566.66,
-    "realizado": 0.12873550376925846,
+    "realizado": 0.1287355037692585,
     "dif": 1558314.63,
     "meta_hoje": 409785.21,
-    "realizado_hoje": 0.5618846761209366
+    "realizado_hoje": 0.5618846761209367
   },
   {
     "rank": 3,
@@ -40,9 +40,9 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 399742.41999999987,
+    "recebido": 399742.4199999998,
     "provisionado": 3486597.99,
-    "realizado": 0.11465113590569122,
+    "realizado": 0.1146511359056912,
     "dif": 3086855.5700000003,
     "meta_hoje": 740551.79,
     "realizado_hoje": 0.5397899585118818
@@ -52,9 +52,9 @@
     "regional": "MG1",
     "destaque_hoje": "V4 Company Almeida & Associados",
     "destaque_mes": "V4 Company SBF & Co",
-    "recebido": 379477.96,
+    "recebido": 379477.95999999996,
     "provisionado": 3388288.48,
-    "realizado": 0.11199694543128158,
+    "realizado": 0.11199694543128157,
     "dif": 3008810.52,
     "meta_hoje": 707706.92,
     "realizado_hoje": 0.536207784996648
@@ -76,12 +76,12 @@
     "regional": "SP1",
     "destaque_hoje": "ROSOLEM VERONEZE & CORDEIRO ASSESSORIA DE MARKETING LTDA",
     "destaque_mes": "V4 Company Ferreira Dias & Co",
-    "recebido": 420331.3299999999,
+    "recebido": 420331.32999999996,
     "provisionado": 4588782.97,
-    "realizado": 0.0915997406606484,
+    "realizado": 0.09159974066064841,
     "dif": 4168451.6399999997,
     "meta_hoje": 931174.86,
-    "realizado_hoje": 0.451398924150508
+    "realizado_hoje": 0.4513989241505081
   },
   {
     "rank": 8,
