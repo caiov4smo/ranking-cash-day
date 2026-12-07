@@ -28,21 +28,21 @@
     "regional": "SP3",
     "destaque_hoje": "V4 Company Assis & Co",
     "destaque_mes": "V4 Company Assis & Co",
-    "recebido": 428223.4200000001,
+    "recebido": 428223.42000000004,
     "provisionado": 3327088.03,
     "realizado": 0.12870817247357297,
     "dif": 2898864.61,
     "meta_hoje": 856380.45,
-    "realizado_hoje": 0.5000387619778104
+    "realizado_hoje": 0.5000387619778103
   },
   {
     "rank": 4,
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 399742.4199999998,
+    "recebido": 399742.41999999987,
     "provisionado": 3486597.99,
-    "realizado": 0.1146511359056912,
+    "realizado": 0.11465113590569122,
     "dif": 3086855.5700000003,
     "meta_hoje": 740551.79,
     "realizado_hoje": 0.5397899585118818
@@ -52,9 +52,9 @@
     "regional": "MG1",
     "destaque_hoje": "V4 Company Almeida & Associados",
     "destaque_mes": "V4 Company SBF & Co",
-    "recebido": 379477.96,
+    "recebido": 379477.95999999996,
     "provisionado": 3388288.48,
-    "realizado": 0.11199694543128158,
+    "realizado": 0.11199694543128157,
     "dif": 3008810.52,
     "meta_hoje": 707706.92,
     "realizado_hoje": 0.536207784996648
@@ -64,12 +64,12 @@
     "regional": "SC",
     "destaque_hoje": "V4 Company Kuerten Ávila & Associados",
     "destaque_mes": "V4 Company Kuerten Ávila & Associados",
-    "recebido": 259043.48999999996,
+    "recebido": 259043.49,
     "provisionado": 2362417.7,
-    "realizado": 0.10965185792504008,
-    "dif": 2103374.2100000004,
+    "realizado": 0.10965185792504009,
+    "dif": 2103374.21,
     "meta_hoje": 755246.41,
-    "realizado_hoje": 0.3429920176648042
+    "realizado_hoje": 0.34299201766480425
   },
   {
     "rank": 7,
