@@ -40,12 +40,12 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 399742.41999999987,
+    "recebido": 399742.4199999999,
     "provisionado": 3486597.99,
-    "realizado": 0.11465113590569122,
+    "realizado": 0.11465113590569123,
     "dif": 3086855.5700000003,
     "meta_hoje": 740551.79,
-    "realizado_hoje": 0.5397899585118818
+    "realizado_hoje": 0.5397899585118819
   },
   {
     "rank": 5,
@@ -100,19 +100,19 @@
     "regional": "NE",
     "destaque_hoje": "V4 Company Lima Soares & Co",
     "destaque_mes": "V4 Company MS & Co",
-    "recebido": 150941.09,
+    "recebido": 150941.09000000003,
     "provisionado": 1828368.11,
-    "realizado": 0.08255508788107226,
+    "realizado": 0.08255508788107227,
     "dif": 1677427.02,
     "meta_hoje": 490953.76,
-    "realizado_hoje": 0.30744461555809244
+    "realizado_hoje": 0.30744461555809255
   },
   {
     "rank": 10,
     "regional": "PR",
     "destaque_hoje": "V4 Company Kuri & Associados",
     "destaque_mes": "V4 Company Kuri & Associados",
-    "recebido": 61685.630000000005,
+    "recebido": 61685.63,
     "provisionado": 763351.32,
     "realizado": 0.08080896486823394,
     "dif": 701665.69,
