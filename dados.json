@@ -16,12 +16,12 @@
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 230252.03000000006,
+    "recebido": 230252.03000000003,
     "provisionado": 1788566.66,
-    "realizado": 0.1287355037692585,
+    "realizado": 0.12873550376925846,
     "dif": 1558314.63,
     "meta_hoje": 409785.21,
-    "realizado_hoje": 0.5618846761209367
+    "realizado_hoje": 0.5618846761209366
   },
   {
     "rank": 3,
@@ -40,12 +40,12 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 399742.4199999999,
+    "recebido": 399742.42000000004,
     "provisionado": 3486597.99,
-    "realizado": 0.11465113590569123,
+    "realizado": 0.11465113590569127,
     "dif": 3086855.5700000003,
     "meta_hoje": 740551.79,
-    "realizado_hoje": 0.5397899585118819
+    "realizado_hoje": 0.539789958511882
   },
   {
     "rank": 5,
@@ -64,12 +64,12 @@
     "regional": "SC",
     "destaque_hoje": "V4 Company Kuerten Ávila & Associados",
     "destaque_mes": "V4 Company Kuerten Ávila & Associados",
-    "recebido": 259043.48999999996,
+    "recebido": 259043.49,
     "provisionado": 2362417.7,
-    "realizado": 0.10965185792504008,
-    "dif": 2103374.2100000004,
+    "realizado": 0.10965185792504009,
+    "dif": 2103374.21,
     "meta_hoje": 755246.41,
-    "realizado_hoje": 0.3429920176648042
+    "realizado_hoje": 0.34299201766480425
   },
   {
     "rank": 7,
