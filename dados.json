@@ -4,12 +4,12 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 212023.91999999998,
+    "recebido": 212023.91999999995,
     "provisionado": 1002361.83,
-    "realizado": 0.21152433547873625,
-    "dif": 790337.9099999999,
+    "realizado": 0.21152433547873623,
+    "dif": 790337.91,
     "meta_hoje": 382230.46,
-    "realizado_hoje": 0.5547017890724878
+    "realizado_hoje": 0.5547017890724877
   },
   {
     "rank": 2,
@@ -28,9 +28,9 @@
     "regional": "SC",
     "destaque_hoje": "V4 Company Kuerten Ávila & Associados",
     "destaque_mes": "V4 Company Nk & Co.",
-    "recebido": 454092.1599999999,
+    "recebido": 454092.16,
     "provisionado": 2359315,
-    "realizado": 0.1924677967969516,
+    "realizado": 0.19246779679695164,
     "dif": 1905222.84,
     "meta_hoje": 756139.42,
     "realizado_hoje": 0.6005402548646385
@@ -40,24 +40,24 @@
     "regional": "MG1",
     "destaque_hoje": "V4 Company Almeida & Associados",
     "destaque_mes": "V4 Company UDI & Co.",
-    "recebido": 646439.27,
+    "recebido": 646439.2699999998,
     "provisionado": 3457097.77,
-    "realizado": 0.18698900436362262,
+    "realizado": 0.18698900436362254,
     "dif": 2810658.5,
     "meta_hoje": 675687.09,
-    "realizado_hoje": 0.9567139576397709
+    "realizado_hoje": 0.9567139576397705
   },
   {
     "rank": 5,
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 587888.8799999999,
+    "recebido": 587888.8799999998,
     "provisionado": 3434246.01,
-    "realizado": 0.17118426527632477,
+    "realizado": 0.17118426527632474,
     "dif": 2846357.13,
     "meta_hoje": 754666.01,
-    "realizado_hoje": 0.7790053774914282
+    "realizado_hoje": 0.779005377491428
   },
   {
     "rank": 6,
@@ -124,11 +124,11 @@
     "regional": "SP1",
     "destaque_hoje": "V4 Company Godoy Rosendo & Co.",
     "destaque_mes": "V4 Company Ferreira Dias & Co",
-    "recebido": 635221.0499999999,
+    "recebido": 635221.05,
     "provisionado": 4706689.14,
-    "realizado": 0.134961335050056,
+    "realizado": 0.13496133505005603,
     "dif": 4071468.09,
     "meta_hoje": 1001373.76,
-    "realizado_hoje": 0.6343496058854188
+    "realizado_hoje": 0.6343496058854189
   }
 ]
