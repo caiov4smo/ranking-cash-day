@@ -4,9 +4,9 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 194364.62,
+    "recebido": 194364.61999999997,
     "provisionado": 1002448.9,
-    "realizado": 0.19388980326079464,
+    "realizado": 0.1938898032607946,
     "dif": 808084.28,
     "meta_hoje": 379039.26,
     "realizado_hoje": 0.5127822906788072
@@ -28,7 +28,7 @@
     "regional": "SC",
     "destaque_hoje": "V4 Company Kuerten Ávila & Associados",
     "destaque_mes": "V4 Company Nk & Co.",
-    "recebido": 405466.76999999996,
+    "recebido": 405466.7699999999,
     "provisionado": 2351728.67,
     "realizado": 0.17241222389826116,
     "dif": 1946261.9,
@@ -40,48 +40,48 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 509748.4999999999,
+    "recebido": 509748.4999999998,
     "provisionado": 3452588.71,
-    "realizado": 0.14764240482035287,
+    "realizado": 0.14764240482035285,
     "dif": 2942840.21,
     "meta_hoje": 758655.47,
-    "realizado_hoje": 0.6719103995915299
+    "realizado_hoje": 0.6719103995915298
   },
   {
     "rank": 5,
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 259290.36000000004,
+    "recebido": 259290.36000000007,
     "provisionado": 1780645.69,
     "realizado": 0.14561591980715718,
     "dif": 1521355.3299999998,
     "meta_hoje": 401002.56,
-    "realizado_hoje": 0.6466052486048968
+    "realizado_hoje": 0.6466052486048969
   },
   {
     "rank": 6,
     "regional": "NE",
     "destaque_hoje": "V4 Company MS & Co",
     "destaque_mes": "V4 Company MS & Co",
-    "recebido": 269444.85000000015,
+    "recebido": 269444.85000000003,
     "provisionado": 1897581.26,
-    "realizado": 0.14199384009515365,
+    "realizado": 0.14199384009515356,
     "dif": 1628136.41,
     "meta_hoje": 534048.56,
-    "realizado_hoje": 0.5045324904536773
+    "realizado_hoje": 0.5045324904536771
   },
   {
     "rank": 7,
     "regional": "MG1",
     "destaque_hoje": "V4 Company Almeida & Associados",
     "destaque_mes": "V4 Company SBF & Co",
-    "recebido": 474136.65,
+    "recebido": 474136.64999999997,
     "provisionado": 3347593.61,
     "realizado": 0.1416350684215818,
     "dif": 2873456.96,
     "meta_hoje": 701651.34,
-    "realizado_hoje": 0.6757439528299056
+    "realizado_hoje": 0.6757439528299055
   },
   {
     "rank": 8,
