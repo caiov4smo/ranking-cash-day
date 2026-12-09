@@ -40,24 +40,24 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 215823.91999999998,
+    "recebido": 215823.91999999995,
     "provisionado": 1108377.12,
-    "realizado": 0.19472065608860634,
+    "realizado": 0.1947206560886063,
     "dif": 892553.2000000002,
     "meta_hoje": 498104.43,
-    "realizado_hoje": 0.43329050496499294
+    "realizado_hoje": 0.4332905049649929
   },
   {
     "rank": 5,
     "regional": "NE",
     "destaque_hoje": "V4 Company Lima Soares & Co",
     "destaque_mes": "V4 Company MS & Co",
-    "recebido": 372022.79000000015,
+    "recebido": 372022.7900000002,
     "provisionado": 1956517.05,
-    "realizado": 0.19014543727078695,
+    "realizado": 0.19014543727078698,
     "dif": 1584494.2599999998,
     "meta_hoje": 651723.25,
-    "realizado_hoje": 0.5708293972940204
+    "realizado_hoje": 0.5708293972940205
   },
   {
     "rank": 6,
@@ -100,10 +100,10 @@
     "regional": "PR",
     "destaque_hoje": "V4 Company Kuri & Associados",
     "destaque_mes": "V4 Company Kuri & Associados",
-    "recebido": 113382.43,
+    "recebido": 113382.43000000001,
     "provisionado": 752135.52,
-    "realizado": 0.15074734138337195,
-    "dif": 638753.0900000001,
+    "realizado": 0.15074734138337198,
+    "dif": 638753.09,
     "meta_hoje": 186312.61,
     "realizado_hoje": 0.6085601505985022
   },
