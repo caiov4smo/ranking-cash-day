@@ -16,48 +16,48 @@
     "regional": "SP3",
     "destaque_hoje": "V4 Company Assis & Co",
     "destaque_mes": "V4 Company Augusto & Co.",
-    "recebido": 800558.5400000002,
+    "recebido": 800558.54,
     "provisionado": 3225528.27,
-    "realizado": 0.24819455077973945,
+    "realizado": 0.24819455077973943,
     "dif": 2424969.73,
     "meta_hoje": 868116.03,
-    "realizado_hoje": 0.9221791930279183
+    "realizado_hoje": 0.9221791930279182
   },
   {
     "rank": 3,
     "regional": "MG1",
     "destaque_hoje": "V4 Company Almeida & Associados",
     "destaque_mes": "V4 Company UDI & Co.",
-    "recebido": 792799.35,
+    "recebido": 792799.3500000001,
     "provisionado": 3421118.1,
-    "realizado": 0.23173691373004632,
+    "realizado": 0.23173691373004635,
     "dif": 2628318.75,
     "meta_hoje": 791545.54,
-    "realizado_hoje": 1.001584002355695
+    "realizado_hoje": 1.0015840023556952
   },
   {
     "rank": 4,
     "regional": "SC",
     "destaque_hoje": "V4 Company Kuerten Ávila & Associados",
     "destaque_mes": "V4 Company Nk & Co.",
-    "recebido": 533758.0800000001,
+    "recebido": 533758.08,
     "provisionado": 2322050.94,
-    "realizado": 0.22986493138690578,
+    "realizado": 0.22986493138690572,
     "dif": 1788292.8599999999,
     "meta_hoje": 765481.9,
-    "realizado_hoje": 0.6972837372118139
+    "realizado_hoje": 0.6972837372118138
   },
   {
     "rank": 5,
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 718539.51,
+    "recebido": 718539.5099999999,
     "provisionado": 3287497.66,
-    "realizado": 0.21856730690418194,
+    "realizado": 0.2185673069041819,
     "dif": 2568958.1500000004,
     "meta_hoje": 775754.18,
-    "realizado_hoje": 0.9262463916082282
+    "realizado_hoje": 0.9262463916082281
   },
   {
     "rank": 6,
@@ -100,12 +100,12 @@
     "regional": "SP1",
     "destaque_hoje": "ROSOLEM VERONEZE & CORDEIRO ASSESSORIA DE MARKETING LTDA",
     "destaque_mes": "V4 Company Lima Moreira Rodrigues & Co.",
-    "recebido": 810660.9199999999,
+    "recebido": 810660.92,
     "provisionado": 4523505.37,
-    "realizado": 0.17921077874170843,
+    "realizado": 0.17921077874170846,
     "dif": 3712844.45,
     "meta_hoje": 941468.62,
-    "realizado_hoje": 0.8610599469581895
+    "realizado_hoje": 0.8610599469581897
   },
   {
     "rank": 10,
