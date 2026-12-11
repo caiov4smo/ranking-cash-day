@@ -4,48 +4,48 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 397675.91,
+    "recebido": 397675.9099999999,
     "provisionado": 1189876.95,
-    "realizado": 0.33421599603219476,
+    "realizado": 0.3342159960321947,
     "dif": 792201.04,
     "meta_hoje": 683306.03,
-    "realizado_hoje": 0.5819880003107831
+    "realizado_hoje": 0.581988000310783
   },
   {
     "rank": 2,
     "regional": "SP3",
     "destaque_hoje": "V4 Company Assis & Co",
     "destaque_mes": "V4 Company Augusto & Co.",
-    "recebido": 936699.41,
+    "recebido": 936699.4100000001,
     "provisionado": 3289385.67,
-    "realizado": 0.2847642398831269,
+    "realizado": 0.28476423988312694,
     "dif": 2352686.26,
     "meta_hoje": 1354361.64,
-    "realizado_hoje": 0.691616908169372
+    "realizado_hoje": 0.6916169081693722
   },
   {
     "rank": 3,
     "regional": "SC",
     "destaque_hoje": "V4 Company Kuerten Ávila & Associados",
     "destaque_mes": "V4 Company Rdgs Assessoria De Marketing & Co.",
-    "recebido": 646032.3800000001,
+    "recebido": 646032.38,
     "provisionado": 2276407.41,
-    "realizado": 0.28379470966491016,
-    "dif": 1630375.03,
+    "realizado": 0.2837947096649101,
+    "dif": 1630375.0300000003,
     "meta_hoje": 1108773.53,
-    "realizado_hoje": 0.58265494487409
+    "realizado_hoje": 0.5826549448740899
   },
   {
     "rank": 4,
     "regional": "MG1",
     "destaque_hoje": "V4 Company UDI & Co.",
     "destaque_mes": "V4 Company SBN & Co.",
-    "recebido": 937464.0299999998,
+    "recebido": 937464.0299999997,
     "provisionado": 3400810.3,
-    "realizado": 0.27565901867563736,
+    "realizado": 0.2756590186756373,
     "dif": 2463346.27,
     "meta_hoje": 1382011.46,
-    "realizado_hoje": 0.6783330363989889
+    "realizado_hoje": 0.6783330363989888
   },
   {
     "rank": 5,
@@ -100,12 +100,12 @@
     "regional": "SP1",
     "destaque_hoje": "ROSOLEM VERONEZE & CORDEIRO ASSESSORIA DE MARKETING LTDA",
     "destaque_mes": "V4 Company Lima Moreira Rodrigues & Co.",
-    "recebido": 1017850.5099999999,
+    "recebido": 1017850.51,
     "provisionado": 4488095.34,
-    "realizado": 0.226788967901025,
+    "realizado": 0.22678896790102504,
     "dif": 3470244.83,
     "meta_hoje": 1698269.98,
-    "realizado_hoje": 0.5993455233778553
+    "realizado_hoje": 0.5993455233778554
   },
   {
     "rank": 10,
@@ -124,11 +124,11 @@
     "regional": "RJ",
     "destaque_hoje": "V4 Company Franzner & Co.",
     "destaque_mes": "V4 Company Alves & Co.",
-    "recebido": 494191.36999999994,
+    "recebido": 494191.37,
     "provisionado": 2294342.5,
-    "realizado": 0.21539563949148827,
-    "dif": 1800151.1300000001,
+    "realizado": 0.2153956394914883,
+    "dif": 1800151.13,
     "meta_hoje": 1003499.12,
-    "realizado_hoje": 0.4924681647952018
+    "realizado_hoje": 0.49246816479520183
   }
 ]
