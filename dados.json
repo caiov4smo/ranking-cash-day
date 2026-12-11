@@ -4,12 +4,12 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 397675.90999999986,
+    "recebido": 397675.9099999999,
     "provisionado": 1191590.47,
-    "realizado": 0.3337353898105612,
+    "realizado": 0.3337353898105613,
     "dif": 793914.56,
     "meta_hoje": 685046.82,
-    "realizado_hoje": 0.5805090957140708
+    "realizado_hoje": 0.5805090957140709
   },
   {
     "rank": 2,
@@ -40,36 +40,36 @@
     "regional": "MG1",
     "destaque_hoje": "V4 Company UDI & Co.",
     "destaque_mes": "V4 Company SBN & Co.",
-    "recebido": 937464.0299999999,
+    "recebido": 937464.0300000001,
     "provisionado": 3400627.25,
-    "realizado": 0.27567385693330543,
-    "dif": 2463163.22,
+    "realizado": 0.2756738569333055,
+    "dif": 2463163.2199999997,
     "meta_hoje": 1381937.07,
-    "realizado_hoje": 0.6783695512271046
+    "realizado_hoje": 0.6783695512271047
   },
   {
     "rank": 5,
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 871844.5800000001,
+    "recebido": 871844.58,
     "provisionado": 3274452.35,
     "realizado": 0.2662566092922378,
     "dif": 2402607.77,
     "meta_hoje": 1368326.87,
-    "realizado_hoje": 0.6371610461760501
+    "realizado_hoje": 0.63716104617605
   },
   {
     "rank": 6,
     "regional": "NE",
     "destaque_hoje": "V4 Company Lima Soares & Co",
     "destaque_mes": "V4 Company MS & Co",
-    "recebido": 505869.54000000004,
+    "recebido": 505869.54000000015,
     "provisionado": 1927276.17,
-    "realizado": 0.2624790094301846,
+    "realizado": 0.26247900943018465,
     "dif": 1421406.63,
     "meta_hoje": 916809.44,
-    "realizado_hoje": 0.5517717400466557
+    "realizado_hoje": 0.551771740046656
   },
   {
     "rank": 7,
@@ -88,12 +88,12 @@
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 511433.78000000014,
+    "recebido": 511433.7800000001,
     "provisionado": 2010582.39,
-    "realizado": 0.2543709636291006,
+    "realizado": 0.25437096362910055,
     "dif": 1499148.6099999999,
     "meta_hoje": 919363.92,
-    "realizado_hoje": 0.5562908972977754
+    "realizado_hoje": 0.5562908972977753
   },
   {
     "rank": 9,
@@ -124,11 +124,11 @@
     "regional": "RJ",
     "destaque_hoje": "V4 Company Franzner & Co.",
     "destaque_mes": "V4 Company Alves & Co.",
-    "recebido": 494191.3699999999,
+    "recebido": 499429.45999999996,
     "provisionado": 2294219,
-    "realizado": 0.21540723444448848,
-    "dif": 1800027.6300000001,
+    "realizado": 0.21769040357524716,
+    "dif": 1794789.54,
     "meta_hoje": 1003445.11,
-    "realizado_hoje": 0.49249467168164274
+    "realizado_hoje": 0.4977147778417097
   }
 ]
