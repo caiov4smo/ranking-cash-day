@@ -4,19 +4,19 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 433789.48000000004,
+    "recebido": 433789.48,
     "provisionado": 1169324.22,
-    "realizado": 0.37097451038857304,
+    "realizado": 0.370974510388573,
     "dif": 735534.74,
     "meta_hoje": 691248.41,
-    "realizado_hoje": 0.6275449950040392
+    "realizado_hoje": 0.627544995004039
   },
   {
     "rank": 2,
     "regional": "PR",
     "destaque_hoje": "V4 Company Kuri & Associados",
     "destaque_mes": "V4 Company Kuri & Associados",
-    "recebido": 243978.44999999998,
+    "recebido": 243978.44999999995,
     "provisionado": 719424.74,
     "realizado": 0.3391299137141155,
     "dif": 475446.29000000004,
@@ -40,84 +40,84 @@
     "regional": "RJ",
     "destaque_hoje": "V4 Company Gulias & Associados",
     "destaque_mes": "V4 Company Lima Bussolotti & Co",
-    "recebido": 753224.39,
+    "recebido": 753224.3900000001,
     "provisionado": 2319458.74,
-    "realizado": 0.32474144808456473,
+    "realizado": 0.3247414480845648,
     "dif": 1566234.35,
     "meta_hoje": 1041077.9,
-    "realizado_hoje": 0.7235043506350486
+    "realizado_hoje": 0.7235043506350487
   },
   {
     "rank": 5,
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 1062156.75,
+    "recebido": 1062156.7499999998,
     "provisionado": 3295103.52,
-    "realizado": 0.3223439699399793,
-    "dif": 2232946.77,
+    "realizado": 0.3223439699399792,
+    "dif": 2232946.7700000005,
     "meta_hoje": 1374416.69,
-    "realizado_hoje": 0.7728054801197154
+    "realizado_hoje": 0.7728054801197153
   },
   {
     "rank": 6,
     "regional": "SP3",
     "destaque_hoje": "V4 Company Assis & Co",
     "destaque_mes": "V4 Company Augusto & Co.",
-    "recebido": 1025304.6099999999,
+    "recebido": 1025304.6100000001,
     "provisionado": 3269693.42,
-    "realizado": 0.3135782100329149,
-    "dif": 2244388.81,
+    "realizado": 0.313578210032915,
+    "dif": 2244388.8099999996,
     "meta_hoje": 1329259.8,
-    "realizado_hoje": 0.7713350016302305
+    "realizado_hoje": 0.7713350016302306
   },
   {
     "rank": 7,
     "regional": "NE",
     "destaque_hoje": "V4 Company Lima Soares & Co",
     "destaque_mes": "V4 Company MS & Co",
-    "recebido": 622821.66,
+    "recebido": 622821.6600000003,
     "provisionado": 1988636.44,
-    "realizado": 0.31319030843063506,
+    "realizado": 0.31319030843063517,
     "dif": 1365814.7799999998,
     "meta_hoje": 992306.77,
-    "realizado_hoje": 0.6276503182579315
+    "realizado_hoje": 0.6276503182579317
   },
   {
     "rank": 8,
     "regional": "SC",
     "destaque_hoje": "V4 Company Kuerten Ávila & Associados",
     "destaque_mes": "V4 Company Rdgs Assessoria De Marketing & Co.",
-    "recebido": 712502.8300000002,
+    "recebido": 712502.83,
     "provisionado": 2292079,
-    "realizado": 0.31085439463473996,
+    "realizado": 0.3108543946347399,
     "dif": 1579576.17,
     "meta_hoje": 1137111.9,
-    "realizado_hoje": 0.6265898984963575
+    "realizado_hoje": 0.6265898984963573
   },
   {
     "rank": 9,
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 595525.8900000002,
+    "recebido": 595525.8900000001,
     "provisionado": 1995470.81,
-    "realizado": 0.29843878798708173,
+    "realizado": 0.2984387879870817,
     "dif": 1399944.92,
     "meta_hoje": 900334.39,
-    "realizado_hoje": 0.6614496753811662
+    "realizado_hoje": 0.6614496753811661
   },
   {
     "rank": 10,
     "regional": "SP1",
     "destaque_hoje": "ROSOLEM VERONEZE & CORDEIRO ASSESSORIA DE MARKETING LTDA",
     "destaque_mes": "V4 Company Lima Moreira Rodrigues & Co.",
-    "recebido": 1300298.0900000003,
+    "recebido": 1300298.09,
     "provisionado": 4458804.34,
-    "realizado": 0.29162483725401606,
-    "dif": 3158506.2499999995,
+    "realizado": 0.291624837254016,
+    "dif": 3158506.25,
     "meta_hoje": 1653678.82,
-    "realizado_hoje": 0.7863063094682439
+    "realizado_hoje": 0.7863063094682436
   },
   {
     "rank": 11,
