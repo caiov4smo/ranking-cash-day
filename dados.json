@@ -52,36 +52,36 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 1062156.7499999995,
+    "recebido": 1062156.7500000002,
     "provisionado": 3295103.52,
-    "realizado": 0.32234396993997916,
-    "dif": 2232946.7700000005,
+    "realizado": 0.3223439699399794,
+    "dif": 2232946.7699999996,
     "meta_hoje": 1374416.69,
-    "realizado_hoje": 0.7728054801197151
+    "realizado_hoje": 0.7728054801197156
   },
   {
     "rank": 6,
     "regional": "SP3",
     "destaque_hoje": "V4 Company Assis & Co",
     "destaque_mes": "V4 Company Augusto & Co.",
-    "recebido": 1025304.6100000001,
+    "recebido": 1025304.6099999999,
     "provisionado": 3269693.42,
-    "realizado": 0.313578210032915,
-    "dif": 2244388.8099999996,
+    "realizado": 0.3135782100329149,
+    "dif": 2244388.81,
     "meta_hoje": 1329259.8,
-    "realizado_hoje": 0.7713350016302306
+    "realizado_hoje": 0.7713350016302305
   },
   {
     "rank": 7,
     "regional": "NE",
     "destaque_hoje": "V4 Company Lima Soares & Co",
     "destaque_mes": "V4 Company MS & Co",
-    "recebido": 622821.6600000003,
+    "recebido": 622821.6599999999,
     "provisionado": 1988636.44,
-    "realizado": 0.31319030843063517,
-    "dif": 1365814.7799999998,
+    "realizado": 0.313190308430635,
+    "dif": 1365814.78,
     "meta_hoje": 992306.77,
-    "realizado_hoje": 0.6276503182579317
+    "realizado_hoje": 0.6276503182579314
   },
   {
     "rank": 8,
@@ -112,12 +112,12 @@
     "regional": "SP1",
     "destaque_hoje": "ROSOLEM VERONEZE & CORDEIRO ASSESSORIA DE MARKETING LTDA",
     "destaque_mes": "V4 Company Lima Moreira Rodrigues & Co.",
-    "recebido": 1304523.37,
+    "recebido": 1304523.3700000003,
     "provisionado": 4458804.34,
-    "realizado": 0.29257246349589766,
+    "realizado": 0.2925724634958977,
     "dif": 3154280.9699999997,
     "meta_hoje": 1653678.82,
-    "realizado_hoje": 0.7888613884526864
+    "realizado_hoje": 0.7888613884526865
   },
   {
     "rank": 11,
