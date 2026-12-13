@@ -16,24 +16,24 @@
     "regional": "PR",
     "destaque_hoje": "V4 Company Kuri & Associados",
     "destaque_mes": "V4 Company Kuri & Associados",
-    "recebido": 243978.45,
+    "recebido": 243978.44999999998,
     "provisionado": 717564.13,
-    "realizado": 0.3400092616112235,
-    "dif": 473585.68,
+    "realizado": 0.34000926161122347,
+    "dif": 473585.68000000005,
     "meta_hoje": 313990.96,
-    "realizado_hoje": 0.7770238034878456
+    "realizado_hoje": 0.7770238034878455
   },
   {
     "rank": 3,
     "regional": "RJ",
     "destaque_hoje": "V4 Company Gulias & Associados",
     "destaque_mes": "V4 Company Lima Bussolotti & Co",
-    "recebido": 767852.8700000001,
+    "recebido": 767852.8699999999,
     "provisionado": 2313460.04,
-    "realizado": 0.33190669245361165,
-    "dif": 1545607.17,
+    "realizado": 0.33190669245361154,
+    "dif": 1545607.1700000002,
     "meta_hoje": 1098154.54,
-    "realizado_hoje": 0.6992211405873713
+    "realizado_hoje": 0.6992211405873711
   },
   {
     "rank": 4,
@@ -52,33 +52,33 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 1067053.5600000003,
+    "recebido": 1067053.56,
     "provisionado": 3286581.56,
-    "realizado": 0.32466973374000196,
+    "realizado": 0.3246697337400019,
     "dif": 2219528,
     "meta_hoje": 1381668.01,
-    "realizado_hoje": 0.772293743704756
+    "realizado_hoje": 0.7722937437047559
   },
   {
     "rank": 6,
     "regional": "NE",
     "destaque_hoje": "V4 Company Lima Soares & Co",
     "destaque_mes": "V4 Company MS & Co",
-    "recebido": 646384.4800000001,
+    "recebido": 646384.4799999999,
     "provisionado": 2007821.11,
-    "realizado": 0.3219333021157448,
-    "dif": 1361436.63,
+    "realizado": 0.32193330211574467,
+    "dif": 1361436.6300000004,
     "meta_hoje": 1038299.17,
-    "realizado_hoje": 0.6225416514587024
+    "realizado_hoje": 0.6225416514587022
   },
   {
     "rank": 7,
     "regional": "SP3",
     "destaque_hoje": "V4 Company Assis & Co",
     "destaque_mes": "V4 Company Augusto & Co.",
-    "recebido": 1025304.6100000001,
+    "recebido": 1025304.61,
     "provisionado": 3269795.22,
-    "realizado": 0.3135684472619665,
+    "realizado": 0.3135684472619664,
     "dif": 2244490.6100000003,
     "meta_hoje": 1347129.09,
     "realizado_hoje": 0.7611034589120186
