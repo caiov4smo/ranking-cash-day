@@ -4,12 +4,12 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 433789.4799999998,
+    "recebido": 433789.48,
     "provisionado": 1202568.22,
-    "realizado": 0.36071922805344037,
-    "dif": 768778.7400000002,
+    "realizado": 0.3607192280534405,
+    "dif": 768778.74,
     "meta_hoje": 790323.43,
-    "realizado_hoje": 0.5488758950243949
+    "realizado_hoje": 0.5488758950243952
   },
   {
     "rank": 2,
@@ -52,24 +52,24 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 1067053.5600000003,
+    "recebido": 1067053.5599999998,
     "provisionado": 3283783.55,
-    "realizado": 0.3249463747389807,
-    "dif": 2216729.9899999993,
+    "realizado": 0.3249463747389805,
+    "dif": 2216729.99,
     "meta_hoje": 1419941.97,
-    "realizado_hoje": 0.7514768790164011
+    "realizado_hoje": 0.7514768790164008
   },
   {
     "rank": 6,
     "regional": "NE",
     "destaque_hoje": "V4 Company Lima Soares & Co",
     "destaque_mes": "V4 Company MS & Co",
-    "recebido": 646384.48,
+    "recebido": 646384.4800000001,
     "provisionado": 2034227.22,
-    "realizado": 0.31775431655073416,
-    "dif": 1387842.74,
+    "realizado": 0.3177543165507342,
+    "dif": 1387842.7399999998,
     "meta_hoje": 1112136.04,
-    "realizado_hoje": 0.5812099030618592
+    "realizado_hoje": 0.5812099030618593
   },
   {
     "rank": 7,
@@ -88,12 +88,12 @@
     "regional": "SC",
     "destaque_hoje": "V4 Company Kuerten Ávila & Associados",
     "destaque_mes": "V4 Company Rdgs Assessoria De Marketing & Co.",
-    "recebido": 712502.8300000002,
+    "recebido": 712502.83,
     "provisionado": 2284204.81,
-    "realizado": 0.3119259826792853,
+    "realizado": 0.3119259826792852,
     "dif": 1571701.98,
     "meta_hoje": 1177653.85,
-    "realizado_hoje": 0.6050188941342994
+    "realizado_hoje": 0.6050188941342992
   },
   {
     "rank": 9,
