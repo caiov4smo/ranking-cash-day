@@ -4,12 +4,12 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 433789.48000000004,
+    "recebido": 433789.47999999986,
     "provisionado": 1202568.22,
-    "realizado": 0.36071922805344053,
-    "dif": 768778.74,
+    "realizado": 0.36071922805344037,
+    "dif": 768778.7400000001,
     "meta_hoje": 729060.71,
-    "realizado_hoje": 0.5949977471697797
+    "realizado_hoje": 0.5949977471697795
   },
   {
     "rank": 2,
@@ -28,12 +28,12 @@
     "regional": "RJ",
     "destaque_hoje": "V4 Company Gulias & Associados",
     "destaque_mes": "V4 Company Lima Bussolotti & Co",
-    "recebido": 767852.8700000001,
+    "recebido": 767852.87,
     "provisionado": 2311490.49,
-    "realizado": 0.3321894999446872,
+    "realizado": 0.33218949994468716,
     "dif": 1543637.62,
     "meta_hoje": 1097219.64,
-    "realizado_hoje": 0.6998169208855942
+    "realizado_hoje": 0.6998169208855941
   },
   {
     "rank": 4,
@@ -52,24 +52,24 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 1067053.5599999994,
+    "recebido": 1067053.5600000003,
     "provisionado": 3283783.55,
-    "realizado": 0.3249463747389804,
-    "dif": 2216729.99,
+    "realizado": 0.3249463747389807,
+    "dif": 2216729.9899999993,
     "meta_hoje": 1380491.74,
-    "realizado_hoje": 0.7729517889038579
+    "realizado_hoje": 0.7729517889038585
   },
   {
     "rank": 6,
     "regional": "NE",
     "destaque_hoje": "V4 Company Lima Soares & Co",
     "destaque_mes": "V4 Company MS & Co",
-    "recebido": 646384.4800000002,
+    "recebido": 646384.4799999999,
     "provisionado": 2034227.22,
-    "realizado": 0.3177543165507343,
-    "dif": 1387842.7399999998,
+    "realizado": 0.3177543165507341,
+    "dif": 1387842.7400000002,
     "meta_hoje": 1060822.71,
-    "realizado_hoje": 0.6093237577841827
+    "realizado_hoje": 0.6093237577841824
   },
   {
     "rank": 7,
