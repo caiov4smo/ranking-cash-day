@@ -4,24 +4,24 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 433789.48,
+    "recebido": 433789.48000000004,
     "provisionado": 1202568.22,
-    "realizado": 0.3607192280534405,
+    "realizado": 0.36071922805344053,
     "dif": 768778.74,
     "meta_hoje": 790323.43,
-    "realizado_hoje": 0.5488758950243952
+    "realizado_hoje": 0.5488758950243953
   },
   {
     "rank": 2,
     "regional": "PR",
     "destaque_hoje": "V4 Company Kuri & Associados",
     "destaque_mes": "V4 Company Kuri & Associados",
-    "recebido": 243978.45,
+    "recebido": 243978.44999999998,
     "provisionado": 716953.24,
     "realizado": 0.340298971241137,
-    "dif": 472974.79,
+    "dif": 472974.79000000004,
     "meta_hoje": 324637.01,
-    "realizado_hoje": 0.7515423149073484
+    "realizado_hoje": 0.7515423149073482
   },
   {
     "rank": 3,
@@ -88,12 +88,12 @@
     "regional": "SC",
     "destaque_hoje": "V4 Company Kuerten Ávila & Associados",
     "destaque_mes": "V4 Company Rdgs Assessoria De Marketing & Co.",
-    "recebido": 712502.83,
+    "recebido": 712502.8300000001,
     "provisionado": 2284204.81,
-    "realizado": 0.3119259826792852,
+    "realizado": 0.31192598267928523,
     "dif": 1571701.98,
     "meta_hoje": 1177653.85,
-    "realizado_hoje": 0.6050188941342992
+    "realizado_hoje": 0.6050188941342993
   },
   {
     "rank": 9,
