@@ -4,24 +4,24 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 530885.2499999999,
+    "recebido": 530885.25,
     "provisionado": 1123500.28,
-    "realizado": 0.4725279196192099,
-    "dif": 592615.0300000001,
+    "realizado": 0.47252791961921004,
+    "dif": 592615.03,
     "meta_hoje": 815887.36,
-    "realizado_hoje": 0.6506844890941808
+    "realizado_hoje": 0.6506844890941809
   },
   {
     "rank": 2,
     "regional": "MG1",
     "destaque_hoje": "V4 Company Almeida & Associados",
     "destaque_mes": "V4 Company SBN & Co.",
-    "recebido": 1270436.7799999998,
+    "recebido": 1270436.78,
     "provisionado": 3096287.92,
-    "realizado": 0.4103096394213881,
-    "dif": 1825851.1400000001,
+    "realizado": 0.4103096394213882,
+    "dif": 1825851.14,
     "meta_hoje": 1889040.45,
-    "realizado_hoje": 0.6725302150094244
+    "realizado_hoje": 0.6725302150094246
   },
   {
     "rank": 3,
@@ -40,12 +40,12 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 1198510.32,
+    "recebido": 1198510.3199999994,
     "provisionado": 3011443.95,
-    "realizado": 0.39798526550693397,
-    "dif": 1812933.6300000001,
+    "realizado": 0.39798526550693375,
+    "dif": 1812933.6300000008,
     "meta_hoje": 1726781.48,
-    "realizado_hoje": 0.6940717941913531
+    "realizado_hoje": 0.6940717941913527
   },
   {
     "rank": 5,
@@ -64,12 +64,12 @@
     "regional": "RJ",
     "destaque_hoje": "V4 Company Garcia & Associados",
     "destaque_mes": "V4 Company Lima Bussolotti & Co",
-    "recebido": 856216.4199999999,
+    "recebido": 856216.42,
     "provisionado": 2165970.32,
-    "realizado": 0.39530385624120645,
+    "realizado": 0.3953038562412065,
     "dif": 1309753.9,
     "meta_hoje": 1351615.31,
-    "realizado_hoje": 0.6334764142320938
+    "realizado_hoje": 0.6334764142320939
   },
   {
     "rank": 7,
@@ -88,12 +88,12 @@
     "regional": "SP1",
     "destaque_hoje": "V4 Company Ferreira Dias & Co",
     "destaque_mes": "V4 Company Lima Moreira Rodrigues & Co.",
-    "recebido": 1534719.6199999996,
+    "recebido": 1534719.6200000003,
     "provisionado": 4075428.54,
-    "realizado": 0.37657870943800176,
-    "dif": 2540708.9200000004,
+    "realizado": 0.3765787094380019,
+    "dif": 2540708.92,
     "meta_hoje": 2222897.42,
-    "realizado_hoje": 0.6904140542841603
+    "realizado_hoje": 0.6904140542841606
   },
   {
     "rank": 9,
