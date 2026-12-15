@@ -28,36 +28,36 @@
     "regional": "MG1",
     "destaque_hoje": "V4 Company Almeida & Associados",
     "destaque_mes": "V4 Company SBN & Co.",
-    "recebido": 1218461.7599999998,
+    "recebido": 1218461.76,
     "provisionado": 3096165.05,
-    "realizado": 0.39353902015010467,
-    "dif": 1877703.29,
+    "realizado": 0.3935390201501047,
+    "dif": 1877703.2899999998,
     "meta_hoje": 1888965.49,
-    "realizado_hoje": 0.6450418318653348
+    "realizado_hoje": 0.6450418318653349
   },
   {
     "rank": 4,
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 1149039.4499999997,
+    "recebido": 1149039.4500000002,
     "provisionado": 3011324.45,
-    "realizado": 0.38157278270031636,
-    "dif": 1862285.0000000005,
+    "realizado": 0.3815727827003165,
+    "dif": 1862285,
     "meta_hoje": 1726712.96,
-    "realizado_hoje": 0.6654490217065375
+    "realizado_hoje": 0.6654490217065379
   },
   {
     "rank": 5,
     "regional": "RJ",
     "destaque_hoje": "V4 Company Garcia & Associados",
     "destaque_mes": "V4 Company Lima Bussolotti & Co",
-    "recebido": 819605.9300000002,
+    "recebido": 819605.93,
     "provisionado": 2166962.35,
-    "realizado": 0.3782280435098469,
+    "realizado": 0.37822804350984685,
     "dif": 1347356.42,
     "meta_hoje": 1351561.68,
-    "realizado_hoje": 0.6064140039838953
+    "realizado_hoje": 0.6064140039838952
   },
   {
     "rank": 6,
@@ -112,12 +112,12 @@
     "regional": "SP1",
     "destaque_hoje": "V4 Company Ferreira Dias & Co",
     "destaque_mes": "V4 Company Lima Moreira Rodrigues & Co.",
-    "recebido": 1443775.1000000003,
+    "recebido": 1445149.3800000001,
     "provisionado": 4075266.82,
-    "realizado": 0.3542774409063111,
-    "dif": 2631491.7199999997,
+    "realizado": 0.354614665451525,
+    "dif": 2630117.4399999995,
     "meta_hoje": 2222809.21,
-    "realizado_hoje": 0.6495272259556637
+    "realizado_hoje": 0.6501454886449747
   },
   {
     "rank": 11,
