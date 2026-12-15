@@ -52,21 +52,21 @@
     "regional": "RJ",
     "destaque_hoje": "V4 Company Garcia & Associados",
     "destaque_mes": "V4 Company Lima Bussolotti & Co",
-    "recebido": 856216.42,
+    "recebido": 856216.4199999999,
     "provisionado": 2144093.54,
-    "realizado": 0.3993372509298265,
+    "realizado": 0.39933725092982647,
     "dif": 1287877.12,
     "meta_hoje": 1347355.79,
-    "realizado_hoje": 0.6354790815869059
+    "realizado_hoje": 0.6354790815869058
   },
   {
     "rank": 6,
     "regional": "PR",
     "destaque_hoje": "V4 Company Kuri & Associados",
     "destaque_mes": "V4 Company Kuri & Associados",
-    "recebido": 261268.44999999998,
+    "recebido": 261268.44999999995,
     "provisionado": 660262.03,
-    "realizado": 0.39570418732090346,
+    "realizado": 0.3957041873209034,
     "dif": 398993.5800000001,
     "meta_hoje": 379130.68,
     "realizado_hoje": 0.6891250531347133
@@ -76,10 +76,10 @@
     "regional": "SC",
     "destaque_hoje": "V4 Company Andrade e Oliveira & Co.",
     "destaque_mes": "V4 Company Rdgs Assessoria De Marketing & Co.",
-    "recebido": 842702.03,
+    "recebido": 842702.0300000001,
     "provisionado": 2195561.56,
-    "realizado": 0.3838207251178145,
-    "dif": 1352859.53,
+    "realizado": 0.38382072511781457,
+    "dif": 1352859.5299999998,
     "meta_hoje": 1441173.96,
     "realizado_hoje": 0.584733039445148
   },
@@ -88,12 +88,12 @@
     "regional": "SP1",
     "destaque_hoje": "V4 Company Ferreira Dias & Co",
     "destaque_mes": "V4 Company Lima Moreira Rodrigues & Co.",
-    "recebido": 1555463.0099999998,
+    "recebido": 1555463.0100000002,
     "provisionado": 4093581.01,
-    "realizado": 0.37997611533770526,
-    "dif": 2538118,
+    "realizado": 0.37997611533770537,
+    "dif": 2538117.9999999995,
     "meta_hoje": 2200242.07,
-    "realizado_hoje": 0.7069508538212798
+    "realizado_hoje": 0.70695085382128
   },
   {
     "rank": 9,
@@ -112,12 +112,12 @@
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 717309.4200000004,
+    "recebido": 717309.4200000003,
     "provisionado": 1931935.53,
-    "realizado": 0.3712905575063369,
-    "dif": 1214626.1099999996,
+    "realizado": 0.3712905575063368,
+    "dif": 1214626.1099999999,
     "meta_hoje": 1292046.81,
-    "realizado_hoje": 0.5551729352592112
+    "realizado_hoje": 0.5551729352592111
   },
   {
     "rank": 11,
