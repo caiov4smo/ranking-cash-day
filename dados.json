@@ -4,12 +4,12 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 602414.6099999998,
+    "recebido": 602414.6099999999,
     "provisionado": 1124746.7,
-    "realizado": 0.5356002467044355,
-    "dif": 522332.0900000002,
+    "realizado": 0.5356002467044356,
+    "dif": 522332.0900000001,
     "meta_hoje": 839179.9,
-    "realizado_hoje": 0.7178611046332255
+    "realizado_hoje": 0.7178611046332257
   },
   {
     "rank": 2,
@@ -40,12 +40,12 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 1366570.8299999994,
+    "recebido": 1371442.3500000006,
     "provisionado": 2926016.15,
-    "realizado": 0.46704145156546706,
-    "dif": 1559445.3200000005,
+    "realizado": 0.46870635009994754,
+    "dif": 1554573.7999999993,
     "meta_hoje": 1668671.89,
-    "realizado_hoje": 0.8189571827688662
+    "realizado_hoje": 0.8218765823399834
   },
   {
     "rank": 5,
@@ -64,24 +64,24 @@
     "regional": "NE",
     "destaque_hoje": "V4 Company MS & Co",
     "destaque_mes": "V4 Company Arcanum & Co",
-    "recebido": 881822.8099999999,
+    "recebido": 881822.8099999998,
     "provisionado": 2047333.57,
-    "realizado": 0.430717701756827,
+    "realizado": 0.43071770175682694,
     "dif": 1165510.7600000002,
     "meta_hoje": 1386364.42,
-    "realizado_hoje": 0.636068552596005
+    "realizado_hoje": 0.6360685525960049
   },
   {
     "rank": 7,
     "regional": "SC",
     "destaque_hoje": "V4 Company Andrade e Oliveira & Co.",
     "destaque_mes": "V4 Company Rdgs Assessoria De Marketing & Co.",
-    "recebido": 932696.4100000001,
+    "recebido": 932696.41,
     "provisionado": 2199581.44,
-    "realizado": 0.42403358795389734,
+    "realizado": 0.4240335879538973,
     "dif": 1266885.0299999998,
     "meta_hoje": 1502395.27,
-    "realizado_hoje": 0.6208062742370056
+    "realizado_hoje": 0.6208062742370055
   },
   {
     "rank": 8,
@@ -124,11 +124,11 @@
     "regional": "MG2",
     "destaque_hoje": "V4 Company Menezes & Co.",
     "destaque_mes": "V4 Company Menezes & Co.",
-    "recebido": 401426.62999999995,
+    "recebido": 401426.63,
     "provisionado": 1060427.39,
-    "realizado": 0.37855173657858837,
-    "dif": 659000.76,
+    "realizado": 0.3785517365785884,
+    "dif": 659000.7599999999,
     "meta_hoje": 633034.14,
-    "realizado_hoje": 0.6341310912552045
+    "realizado_hoje": 0.6341310912552046
   }
 ]
