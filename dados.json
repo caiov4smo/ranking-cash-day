@@ -4,22 +4,22 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 715197.9699999999,
+    "recebido": 715197.97,
     "provisionado": 1113382.7,
-    "realizado": 0.64236490292152,
-    "dif": 398184.7300000001,
+    "realizado": 0.6423649029215202,
+    "dif": 398184.73,
     "meta_hoje": 926658.79,
-    "realizado_hoje": 0.7718029308285089
+    "realizado_hoje": 0.7718029308285091
   },
   {
     "rank": 2,
     "regional": "PR",
     "destaque_hoje": "V4 Company Kuri & Associados",
     "destaque_mes": "V4 Company Kuri & Associados",
-    "recebido": 395061.39999999997,
+    "recebido": 395061.4,
     "provisionado": 644581.96,
-    "realizado": 0.61289552689312,
-    "dif": 249520.56,
+    "realizado": 0.6128955268931201,
+    "dif": 249520.55999999994,
     "meta_hoje": 383103.99,
     "realizado_hoje": 1.0312119171611864
   },
@@ -40,63 +40,75 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 1734559.030000001,
+    "recebido": 1734559.0300000007,
     "provisionado": 2970099.98,
     "realizado": 0.5840069498266522,
-    "dif": 1235540.949999999,
+    "dif": 1235540.9499999993,
     "meta_hoje": 1878962.01,
-    "realizado_hoje": 0.923147472257835
+    "realizado_hoje": 0.9231474722578349
   },
   {
     "rank": 5,
     "regional": "RJ",
     "destaque_hoje": "V4 Company Gulias & Associados",
     "destaque_mes": "V4 Company ALPS & Co.",
-    "recebido": 1098321.0900000003,
+    "recebido": 1098321.0899999999,
     "provisionado": 1974459.62,
-    "realizado": 0.5562641438065977,
-    "dif": 876138.5299999998,
+    "realizado": 0.5562641438065975,
+    "dif": 876138.5300000003,
     "meta_hoje": 1338144.53,
-    "realizado_hoje": 0.8207791201747096
+    "realizado_hoje": 0.8207791201747092
   },
   {
     "rank": 6,
     "regional": "MG1",
     "destaque_hoje": "V4 Company Almeida & Associados",
     "destaque_mes": "V4 Company SBN & Co.",
-    "recebido": 1689633.5999999999,
+    "recebido": 1689633.6000000006,
     "provisionado": 3154942.49,
-    "realizado": 0.5355513152317397,
-    "dif": 1465308.8900000004,
+    "realizado": 0.5355513152317399,
+    "dif": 1465308.8899999997,
     "meta_hoje": 2044634.17,
-    "realizado_hoje": 0.8263745293858608
+    "realizado_hoje": 0.8263745293858611
   },
   {
     "rank": 7,
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 1065093.46,
+    "recebido": 1065093.4600000004,
     "provisionado": 2033736.89,
-    "realizado": 0.5237125142574367,
-    "dif": 968643.4299999999,
+    "realizado": 0.5237125142574369,
+    "dif": 968643.4299999995,
     "meta_hoje": 1500118.38,
-    "realizado_hoje": 0.7100062729716038
+    "realizado_hoje": 0.7100062729716041
   },
   {
     "rank": 8,
     "regional": "SC",
     "destaque_hoje": "V4 Company Andrade e Oliveira & Co.",
     "destaque_mes": "V4 Company Rdgs Assessoria De Marketing & Co.",
-    "recebido": 1131631.94,
+    "recebido": 1135172.0000000002,
     "provisionado": 2181125.23,
-    "realizado": 0.5188294209039982,
-    "dif": 1049493.29,
+    "realizado": 0.5204524638871837,
+    "dif": 1045953.2299999997,
     "meta_hoje": 1514011.51,
-    "realizado_hoje": 0.7474394563882807
+    "realizado_hoje": 0.7497776552570596
   },
   {
     "rank": 9,
+    "regional": "SP1",
+    "destaque_hoje": "V4 Company Ferreira Dias & Co",
+    "destaque_mes": "V4 Company Lima Moreira Rodrigues & Co.",
+    "recebido": 2055504.3499999999,
+    "provisionado": 4119016.64,
+    "realizado": 0.49902793060821427,
+    "dif": 2063512.2900000003,
+    "meta_hoje": 2466069.19,
+    "realizado_hoje": 0.8335144684241401
+  },
+  {
+    "rank": 10,
     "regional": "SP3",
     "destaque_hoje": "V4 Company Assis & Co",
     "destaque_mes": "V4 Company Assis & Co",
@@ -106,18 +118,6 @@
     "dif": 1536583.65,
     "meta_hoje": 1838805.75,
     "realizado_hoje": 0.8316695931584943
-  },
-  {
-    "rank": 10,
-    "regional": "SP1",
-    "destaque_hoje": "V4 Company Ferreira Dias & Co",
-    "destaque_mes": "V4 Company Lima Moreira Rodrigues & Co.",
-    "recebido": 2040504.350000001,
-    "provisionado": 4119016.64,
-    "realizado": 0.49538628472255963,
-    "dif": 2078512.289999999,
-    "meta_hoje": 2466069.19,
-    "realizado_hoje": 0.8274319140250891
   },
   {
     "rank": 11,
@@ -136,11 +136,11 @@
     "regional": "MG2",
     "destaque_hoje": "V4 Company Menezes & Co.",
     "destaque_mes": "V4 Company Menezes & Co.",
-    "recebido": 484125.19999999995,
+    "recebido": 484125.20000000007,
     "provisionado": 1078737.56,
-    "realizado": 0.4487886747912995,
-    "dif": 594612.3600000001,
+    "realizado": 0.4487886747912996,
+    "dif": 594612.36,
     "meta_hoje": 711213.41,
-    "realizado_hoje": 0.6807031380356002
+    "realizado_hoje": 0.6807031380356003
   }
 ]
