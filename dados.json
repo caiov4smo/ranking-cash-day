@@ -4,12 +4,12 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 766840.94,
+    "recebido": 766840.9399999998,
     "provisionado": 1164817.01,
-    "realizado": 0.6583359733045107,
-    "dif": 397976.07000000007,
+    "realizado": 0.6583359733045105,
+    "dif": 397976.0700000002,
     "meta_hoje": 982494.72,
-    "realizado_hoje": 0.7805038789419652
+    "realizado_hoje": 0.780503878941965
   },
   {
     "rank": 2,
@@ -28,12 +28,12 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Davi & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 1880864.3700000006,
+    "recebido": 1880864.3699999999,
     "provisionado": 2973561.4,
-    "realizado": 0.6325291853734719,
-    "dif": 1092697.0299999993,
+    "realizado": 0.6325291853734717,
+    "dif": 1092697.03,
     "meta_hoje": 1877699.13,
-    "realizado_hoje": 1.0016857013721898
+    "realizado_hoje": 1.0016857013721894
   },
   {
     "rank": 4,
@@ -64,12 +64,12 @@
     "regional": "MG1",
     "destaque_hoje": "V4 Company Almeida & Associados",
     "destaque_mes": "V4 Company SBN & Co.",
-    "recebido": 1772440.3800000004,
+    "recebido": 1772440.3800000001,
     "provisionado": 3171471.59,
-    "realizado": 0.5588700165527891,
-    "dif": 1399031.2099999995,
+    "realizado": 0.558870016552789,
+    "dif": 1399031.2099999997,
     "meta_hoje": 2032344.19,
-    "realizado_hoje": 0.8721162432629094
+    "realizado_hoje": 0.8721162432629092
   },
   {
     "rank": 7,
@@ -100,12 +100,12 @@
     "regional": "SP3",
     "destaque_hoje": "V4 Company Assis & Co",
     "destaque_mes": "V4 Company Assis & Co",
-    "recebido": 1600766.4699999995,
+    "recebido": 1610511.359999999,
     "provisionado": 3036520.63,
-    "realizado": 0.5271712809011937,
-    "dif": 1435754.1600000004,
+    "realizado": 0.5303805098798222,
+    "dif": 1426009.270000001,
     "meta_hoje": 1826479.95,
-    "realizado_hoje": 0.8764215944445487
+    "realizado_hoje": 0.8817569336033494
   },
   {
     "rank": 10,
