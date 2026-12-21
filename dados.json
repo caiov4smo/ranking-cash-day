@@ -4,36 +4,36 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Kessler & Co.",
     "destaque_mes": "V4 Company Oliveira Gasparetto & Co.",
-    "recebido": 2090387.6899999997,
+    "recebido": 2090387.6899999992,
     "provisionado": 3010873.86,
-    "realizado": 0.6942793976762612,
-    "dif": 920486.1700000002,
+    "realizado": 0.6942793976762611,
+    "dif": 920486.1700000006,
     "meta_hoje": 2415271.58,
-    "realizado_hoje": 0.865487635970113
+    "realizado_hoje": 0.8654876359701128
   },
   {
     "rank": 2,
     "regional": "PR",
     "destaque_hoje": "V4 Company Kuri & Associados",
     "destaque_mes": "V4 Company Kuri & Associados",
-    "recebido": 436467.4199999999,
+    "recebido": 436467.42,
     "provisionado": 635138.02,
-    "realizado": 0.6872009016245003,
-    "dif": 198670.6000000001,
+    "realizado": 0.6872009016245004,
+    "dif": 198670.60000000003,
     "meta_hoje": 461026.44,
-    "realizado_hoje": 0.9467296929868055
+    "realizado_hoje": 0.9467296929868056
   },
   {
     "rank": 3,
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 796498.7399999998,
+    "recebido": 796498.7399999995,
     "provisionado": 1170623.36,
-    "realizado": 0.6804056430242428,
-    "dif": 374124.62000000034,
+    "realizado": 0.6804056430242427,
+    "dif": 374124.6200000006,
     "meta_hoje": 1052960.94,
-    "realizado_hoje": 0.7564371191204868
+    "realizado_hoje": 0.7564371191204866
   },
   {
     "rank": 4,
@@ -76,48 +76,48 @@
     "regional": "SP1",
     "destaque_hoje": "V4 Company Campelo AM & Co",
     "destaque_mes": "V4 Company Lima Moreira Rodrigues & Co.",
-    "recebido": 2448434.0100000016,
+    "recebido": 2448434.010000001,
     "provisionado": 4099980.24,
-    "realizado": 0.5971819049547423,
-    "dif": 1651546.2299999986,
+    "realizado": 0.5971819049547422,
+    "dif": 1651546.229999999,
     "meta_hoje": 3051861.08,
-    "realizado_hoje": 0.8022757084342783
+    "realizado_hoje": 0.8022757084342781
   },
   {
     "rank": 8,
     "regional": "SP3",
     "destaque_hoje": "V4 Company Assis & Co",
     "destaque_mes": "V4 Company Assis & Co",
-    "recebido": 1748633.23,
+    "recebido": 1748633.2299999997,
     "provisionado": 3041797.2,
-    "realizado": 0.5748684461935858,
-    "dif": 1293163.9700000002,
+    "realizado": 0.5748684461935857,
+    "dif": 1293163.9700000004,
     "meta_hoje": 2336840.96,
-    "realizado_hoje": 0.7482893615490205
+    "realizado_hoje": 0.7482893615490204
   },
   {
     "rank": 9,
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 1193713.92,
+    "recebido": 1193713.9200000004,
     "provisionado": 2092038.03,
-    "realizado": 0.5705985755909035,
-    "dif": 898324.1100000001,
+    "realizado": 0.5705985755909038,
+    "dif": 898324.1099999996,
     "meta_hoje": 1820025.21,
-    "realizado_hoje": 0.6558776842437254
+    "realizado_hoje": 0.6558776842437256
   },
   {
     "rank": 10,
     "regional": "SC",
     "destaque_hoje": "V4 Company Kuerten Ávila & Associados",
     "destaque_mes": "V4 Company Rdgs Assessoria De Marketing & Co.",
-    "recebido": 1324297.3799999997,
+    "recebido": 1324297.38,
     "provisionado": 2335884.06,
     "realizado": 0.5669362630951811,
-    "dif": 1011586.6800000004,
+    "dif": 1011586.6800000002,
     "meta_hoje": 2023784.04,
-    "realizado_hoje": 0.6543669452003384
+    "realizado_hoje": 0.6543669452003386
   },
   {
     "rank": 11,
@@ -136,11 +136,11 @@
     "regional": "NE",
     "destaque_hoje": "V4 Company MS & Co",
     "destaque_mes": "V4 Company MS & Co",
-    "recebido": 1102256.4,
+    "recebido": 1102256.4000000001,
     "provisionado": 2028882.48,
-    "realizado": 0.5432825266449144,
-    "dif": 926626.0800000001,
+    "realizado": 0.5432825266449145,
+    "dif": 926626.0799999998,
     "meta_hoje": 1663729.7,
-    "realizado_hoje": 0.6625213218228898
+    "realizado_hoje": 0.6625213218228899
   }
 ]
