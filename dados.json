@@ -4,12 +4,12 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 766840.9399999998,
+    "recebido": 766840.9399999997,
     "provisionado": 1162832.64,
-    "realizado": 0.659459421434885,
-    "dif": 395991.70000000007,
+    "realizado": 0.6594594214348849,
+    "dif": 395991.7000000002,
     "meta_hoje": 1052579.47,
-    "realizado_hoje": 0.7285349580302947
+    "realizado_hoje": 0.7285349580302946
   },
   {
     "rank": 2,
@@ -28,12 +28,12 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Kessler & Co.",
     "destaque_mes": "V4 Company Lorensi & Associados",
-    "recebido": 1880864.3700000006,
+    "recebido": 1880864.3699999996,
     "provisionado": 2972411.67,
-    "realizado": 0.6327738479105085,
-    "dif": 1091547.2999999993,
+    "realizado": 0.6327738479105082,
+    "dif": 1091547.3000000003,
     "meta_hoje": 2391468.13,
-    "realizado_hoje": 0.7864894147679905
+    "realizado_hoje": 0.7864894147679902
   },
   {
     "rank": 4,
@@ -64,72 +64,72 @@
     "regional": "MG1",
     "destaque_hoje": "V4 Company SBN & Co.",
     "destaque_mes": "V4 Company SBN & Co.",
-    "recebido": 1790500.6800000002,
+    "recebido": 1790500.6800000004,
     "provisionado": 3202648.49,
-    "realizado": 0.5590687475040385,
-    "dif": 1412147.81,
+    "realizado": 0.5590687475040386,
+    "dif": 1412147.8099999998,
     "meta_hoje": 2648716.08,
-    "realizado_hoje": 0.6759881489449787
+    "realizado_hoje": 0.6759881489449788
   },
   {
     "rank": 7,
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 1147325.09,
+    "recebido": 1147325.0899999999,
     "provisionado": 2106028.98,
-    "realizado": 0.5447812451279754,
-    "dif": 958703.8899999999,
+    "realizado": 0.5447812451279753,
+    "dif": 958703.8900000001,
     "meta_hoje": 1834333.43,
-    "realizado_hoje": 0.6254724856647246
+    "realizado_hoje": 0.6254724856647245
   },
   {
     "rank": 8,
     "regional": "SP1",
     "destaque_hoje": "V4 Company Campelo AM & Co",
     "destaque_mes": "V4 Company Lima Moreira Rodrigues & Co.",
-    "recebido": 2237613.88,
+    "recebido": 2237613.8800000004,
     "provisionado": 4111609.97,
-    "realizado": 0.5442184196279687,
-    "dif": 1873996.0900000003,
+    "realizado": 0.5442184196279688,
+    "dif": 1873996.0899999999,
     "meta_hoje": 3086772.63,
-    "realizado_hoje": 0.7249040173069048
+    "realizado_hoje": 0.7249040173069049
   },
   {
     "rank": 9,
     "regional": "SP3",
     "destaque_hoje": "V4 Company Assis & Co",
     "destaque_mes": "V4 Company Assis & Co",
-    "recebido": 1619439.4699999997,
+    "recebido": 1619439.47,
     "provisionado": 3031347.63,
-    "realizado": 0.5342308661577029,
-    "dif": 1411908.1600000001,
+    "realizado": 0.534230866157703,
+    "dif": 1411908.16,
     "meta_hoje": 2330783.27,
-    "realizado_hoje": 0.6948048284214773
+    "realizado_hoje": 0.6948048284214774
   },
   {
     "rank": 10,
     "regional": "NE",
     "destaque_hoje": "V4 Company MS & Co",
     "destaque_mes": "V4 Company MS & Co",
-    "recebido": 1092994.3399999999,
+    "recebido": 1092994.3399999996,
     "provisionado": 2080777.18,
-    "realizado": 0.5252817795704583,
-    "dif": 987782.8400000001,
+    "realizado": 0.5252817795704582,
+    "dif": 987782.8400000003,
     "meta_hoje": 1742423.81,
-    "realizado_hoje": 0.627283863849404
+    "realizado_hoje": 0.6272838638494039
   },
   {
     "rank": 11,
     "regional": "SC",
     "destaque_hoje": "V4 Company Rdgs Assessoria De Marketing & Co.",
     "destaque_mes": "V4 Company Rdgs Assessoria De Marketing & Co.",
-    "recebido": 1179970.1099999999,
+    "recebido": 1179970.1099999996,
     "provisionado": 2272700.07,
-    "realizado": 0.5191930627256064,
-    "dif": 1092729.96,
+    "realizado": 0.5191930627256063,
+    "dif": 1092729.9600000002,
     "meta_hoje": 1969664.56,
-    "realizado_hoje": 0.5990716053702057
+    "realizado_hoje": 0.5990716053702055
   },
   {
     "rank": 12,
