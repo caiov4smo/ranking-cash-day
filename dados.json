@@ -4,36 +4,36 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Kessler & Co.",
     "destaque_mes": "V4 Company Oliveira Gasparetto & Co.",
-    "recebido": 2099141.9400000004,
+    "recebido": 2099141.94,
     "provisionado": 3005495.66,
-    "realizado": 0.6984345271022618,
-    "dif": 906353.7199999997,
+    "realizado": 0.6984345271022617,
+    "dif": 906353.7200000002,
     "meta_hoje": 2410957.27,
-    "realizado_hoje": 0.8706674175108878
+    "realizado_hoje": 0.8706674175108877
   },
   {
     "rank": 2,
     "regional": "PR",
     "destaque_hoje": "V4 Company Kuri & Associados",
     "destaque_mes": "V4 Company Kuri & Associados",
-    "recebido": 436467.42,
+    "recebido": 436467.42000000004,
     "provisionado": 634003.5,
     "realizado": 0.6884306159193128,
-    "dif": 197536.08000000002,
+    "dif": 197536.07999999996,
     "meta_hoje": 460202.93,
-    "realizado_hoje": 0.9484238181621312
+    "realizado_hoje": 0.9484238181621313
   },
   {
     "rank": 3,
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 796498.7399999996,
+    "recebido": 796498.74,
     "provisionado": 1168532.32,
-    "realizado": 0.6816232006317118,
-    "dif": 372033.5800000004,
+    "realizado": 0.681623200631712,
+    "dif": 372033.5800000001,
     "meta_hoje": 1051080.07,
-    "realizado_hoje": 0.7577907361520038
+    "realizado_hoje": 0.7577907361520041
   },
   {
     "rank": 4,
@@ -52,12 +52,12 @@
     "regional": "MG1",
     "destaque_hoje": "V4 Company SBN & Co.",
     "destaque_mes": "V4 Company SBN & Co.",
-    "recebido": 1999563.62,
+    "recebido": 1999563.6199999999,
     "provisionado": 3210301.59,
-    "realizado": 0.6228584959832388,
-    "dif": 1210737.9699999997,
+    "realizado": 0.6228584959832387,
+    "dif": 1210737.97,
     "meta_hoje": 2620748.12,
-    "realizado_hoje": 0.7629743601609452
+    "realizado_hoje": 0.7629743601609451
   },
   {
     "rank": 6,
@@ -76,36 +76,36 @@
     "regional": "SP1",
     "destaque_hoje": "V4 Company Campelo AM & Co",
     "destaque_mes": "V4 Company Lima Moreira Rodrigues & Co.",
-    "recebido": 2467215.760000001,
+    "recebido": 2467215.76,
     "provisionado": 4114796.87,
-    "realizado": 0.599596003872726,
-    "dif": 1647581.109999999,
+    "realizado": 0.5995960038727257,
+    "dif": 1647581.1100000003,
     "meta_hoje": 3044990.17,
-    "realizado_hoje": 0.8102540968137185
+    "realizado_hoje": 0.8102540968137181
   },
   {
     "rank": 8,
     "regional": "SC",
     "destaque_hoje": "V4 Company Kuerten Ávila & Associados",
     "destaque_mes": "V4 Company Rdgs Assessoria De Marketing & Co.",
-    "recebido": 1349781.44,
+    "recebido": 1349781.4400000002,
     "provisionado": 2335251.39,
-    "realizado": 0.5780026278027394,
-    "dif": 985469.9500000002,
+    "realizado": 0.5780026278027395,
+    "dif": 985469.95,
     "meta_hoje": 2017640.59,
-    "realizado_hoje": 0.6689900305782408
+    "realizado_hoje": 0.6689900305782409
   },
   {
     "rank": 9,
     "regional": "SP3",
     "destaque_hoje": "V4 Company Assis & Co",
     "destaque_mes": "V4 Company Assis & Co",
-    "recebido": 1750642.4499999997,
+    "recebido": 1750642.4499999993,
     "provisionado": 3036970.58,
-    "realizado": 0.5764436644624986,
-    "dif": 1286328.1300000004,
+    "realizado": 0.5764436644624984,
+    "dif": 1286328.1300000008,
     "meta_hoje": 2332666.75,
-    "realizado_hoje": 0.7504897345495235
+    "realizado_hoje": 0.7504897345495233
   },
   {
     "rank": 10,
@@ -124,12 +124,12 @@
     "regional": "MG2",
     "destaque_hoje": "V4 Company Menezes & Co.",
     "destaque_mes": "V4 Company Menezes & Co.",
-    "recebido": 578562.29,
+    "recebido": 578562.2899999999,
     "provisionado": 1038275.13,
-    "realizado": 0.5572340830315372,
-    "dif": 459712.83999999997,
+    "realizado": 0.5572340830315371,
+    "dif": 459712.8400000001,
     "meta_hoje": 777529.78,
-    "realizado_hoje": 0.7441030618788647
+    "realizado_hoje": 0.7441030618788645
   },
   {
     "rank": 12,
