@@ -28,12 +28,12 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 796498.7399999998,
+    "recebido": 796498.74,
     "provisionado": 1167160.58,
-    "realizado": 0.6824242984628557,
-    "dif": 370661.8400000003,
+    "realizado": 0.6824242984628558,
+    "dif": 370661.8400000001,
     "meta_hoje": 1049846.21,
-    "realizado_hoje": 0.7586813500998396
+    "realizado_hoje": 0.7586813500998398
   },
   {
     "rank": 4,
@@ -52,12 +52,12 @@
     "regional": "MG1",
     "destaque_hoje": "V4 Company SBN & Co.",
     "destaque_mes": "V4 Company SBN & Co.",
-    "recebido": 1999563.6200000006,
+    "recebido": 1999563.6199999996,
     "provisionado": 3215986.05,
-    "realizado": 0.6217575539545641,
-    "dif": 1216422.4299999992,
+    "realizado": 0.6217575539545639,
+    "dif": 1216422.4300000002,
     "meta_hoje": 2702810.39,
-    "realizado_hoje": 0.7398090622257821
+    "realizado_hoje": 0.7398090622257818
   },
   {
     "rank": 6,
@@ -88,36 +88,36 @@
     "regional": "SP3",
     "destaque_hoje": "V4 Company Assis & Co",
     "destaque_mes": "V4 Company Assis & Co",
-    "recebido": 1755778.9500000002,
+    "recebido": 1755778.95,
     "provisionado": 3033405.49,
     "realizado": 0.5788144564873191,
-    "dif": 1277626.54,
+    "dif": 1277626.5400000003,
     "meta_hoje": 2462321.85,
-    "realizado_hoje": 0.7130582665300234
+    "realizado_hoje": 0.7130582665300232
   },
   {
     "rank": 9,
     "regional": "SC",
     "destaque_hoje": "V4 Company Kuerten Ávila & Associados",
     "destaque_mes": "V4 Company Rdgs Assessoria De Marketing & Co.",
-    "recebido": 1349781.4399999995,
+    "recebido": 1349781.4400000002,
     "provisionado": 2332510.05,
-    "realizado": 0.5786819396555224,
-    "dif": 982728.6100000003,
+    "realizado": 0.5786819396555227,
+    "dif": 982728.6099999996,
     "meta_hoje": 2060057.59,
-    "realizado_hoje": 0.6552153913328216
+    "realizado_hoje": 0.655215391332822
   },
   {
     "rank": 10,
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 1193713.9200000002,
+    "recebido": 1193713.9199999997,
     "provisionado": 2085849.65,
-    "realizado": 0.5722914496737578,
-    "dif": 892135.7299999997,
+    "realizado": 0.5722914496737576,
+    "dif": 892135.7300000002,
     "meta_hoje": 1819692.42,
-    "realizado_hoje": 0.6559976328307178
+    "realizado_hoje": 0.6559976328307174
   },
   {
     "rank": 11,
