@@ -4,48 +4,48 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 866778.8599999998,
+    "recebido": 866778.8599999996,
     "provisionado": 1147492.67,
-    "realizado": 0.7553676660958538,
-    "dif": 280713.8100000002,
+    "realizado": 0.7553676660958537,
+    "dif": 280713.8100000003,
     "meta_hoje": 1030842.32,
-    "realizado_hoje": 0.8408452419764837
+    "realizado_hoje": 0.8408452419764836
   },
   {
     "rank": 2,
     "regional": "RS",
     "destaque_hoje": "V4 Company Kessler & Co.",
     "destaque_mes": "V4 Company Oliveira Gasparetto & Co.",
-    "recebido": 2280561.2999999993,
+    "recebido": 2280561.299999999,
     "provisionado": 3022708.23,
-    "realizado": 0.7544761606051535,
-    "dif": 742146.9300000006,
+    "realizado": 0.7544761606051533,
+    "dif": 742146.9300000011,
     "meta_hoje": 2473645,
-    "realizado_hoje": 0.9219436499578555
+    "realizado_hoje": 0.9219436499578553
   },
   {
     "rank": 3,
     "regional": "PR",
     "destaque_hoje": "V4 Company Kuri & Associados",
     "destaque_mes": "V4 Company Kuri & Associados",
-    "recebido": 455058.83999999985,
+    "recebido": 455058.8399999999,
     "provisionado": 629674.9,
-    "realizado": 0.7226885492815417,
-    "dif": 174616.06000000017,
+    "realizado": 0.7226885492815418,
+    "dif": 174616.0600000001,
     "meta_hoje": 460070.73,
-    "realizado_hoje": 0.9891062619871511
+    "realizado_hoje": 0.9891062619871512
   },
   {
     "rank": 4,
     "regional": "MG1",
     "destaque_hoje": "V4 Company Costa Silva Faria & Associados",
     "destaque_mes": "V4 Company SBN & Co.",
-    "recebido": 2223462.0100000002,
+    "recebido": 2223462.0100000007,
     "provisionado": 3163475.77,
-    "realizado": 0.7028541299685694,
-    "dif": 940013.7599999998,
+    "realizado": 0.7028541299685696,
+    "dif": 940013.7599999993,
     "meta_hoje": 2632452.4,
-    "realizado_hoje": 0.8446352192351133
+    "realizado_hoje": 0.8446352192351135
   },
   {
     "rank": 5,
@@ -76,12 +76,12 @@
     "regional": "SP1",
     "destaque_hoje": "V4 Company JMolleto & Co.",
     "destaque_mes": "V4 Company JMolleto & Co.",
-    "recebido": 2672567.490000001,
+    "recebido": 2672567.4900000007,
     "provisionado": 4105690.87,
-    "realizado": 0.6509422103666566,
-    "dif": 1433123.379999999,
+    "realizado": 0.6509422103666564,
+    "dif": 1433123.3799999994,
     "meta_hoje": 3148386.25,
-    "realizado_hoje": 0.8488690007460175
+    "realizado_hoje": 0.8488690007460173
   },
   {
     "rank": 8,
@@ -100,36 +100,36 @@
     "regional": "SP3",
     "destaque_hoje": "V4 Company Assis & Co",
     "destaque_mes": "V4 Company Assis & Co",
-    "recebido": 1851079.3699999996,
+    "recebido": 1851079.3699999999,
     "provisionado": 3028244.82,
     "realizado": 0.6112713733627388,
-    "dif": 1177165.4500000002,
+    "dif": 1177165.45,
     "meta_hoje": 2379811.83,
-    "realizado_hoje": 0.777825938448251
+    "realizado_hoje": 0.7778259384482511
   },
   {
     "rank": 10,
     "regional": "MG2",
     "destaque_hoje": "V4 Company Canovas Mendes & Associados & Co.",
     "destaque_mes": "V4 Company Menezes & Co.",
-    "recebido": 634064.38,
+    "recebido": 634064.3800000001,
     "provisionado": 1049679.64,
-    "realizado": 0.6040551381943543,
-    "dif": 415615.2599999999,
+    "realizado": 0.6040551381943544,
+    "dif": 415615.2599999998,
     "meta_hoje": 820408.83,
-    "realizado_hoje": 0.772863914689948
+    "realizado_hoje": 0.7728639146899481
   },
   {
     "rank": 11,
     "regional": "NE",
     "destaque_hoje": "V4 Company MS & Co",
     "destaque_mes": "V4 Company MS & Co",
-    "recebido": 1257354.08,
+    "recebido": 1257354.0799999998,
     "provisionado": 2112984.77,
-    "realizado": 0.5950606449472895,
-    "dif": 855630.69,
+    "realizado": 0.5950606449472894,
+    "dif": 855630.6900000002,
     "meta_hoje": 1789028.25,
-    "realizado_hoje": 0.7028139885437807
+    "realizado_hoje": 0.7028139885437806
   },
   {
     "rank": 12,
