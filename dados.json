@@ -4,24 +4,24 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Sacon Baseggio & Co",
     "destaque_mes": "V4 Company Oliveira Gasparetto & Co.",
-    "recebido": 2418506.4999999995,
+    "recebido": 2418506.5,
     "provisionado": 3022670.1,
-    "realizado": 0.8001225472803001,
-    "dif": 604163.6000000006,
+    "realizado": 0.8001225472803003,
+    "dif": 604163.6000000001,
     "meta_hoje": 2722217.81,
-    "realizado_hoje": 0.8884323991694109
+    "realizado_hoje": 0.8884323991694111
   },
   {
     "rank": 2,
     "regional": "MATRIZ",
     "destaque_hoje": "V4 Company Oliva & Co.",
     "destaque_mes": "V4 Company Dalanora Hansen & CO & Co.",
-    "recebido": 46551.57,
+    "recebido": 46551.57000000001,
     "provisionado": 59015.3,
-    "realizado": 0.7888051064723893,
-    "dif": 12463.730000000003,
+    "realizado": 0.7888051064723894,
+    "dif": 12463.729999999996,
     "meta_hoje": 46621.44,
-    "realizado_hoje": 0.9985013332921505
+    "realizado_hoje": 0.9985013332921506
   },
   {
     "rank": 3,
@@ -52,12 +52,12 @@
     "regional": "PR",
     "destaque_hoje": "V4 Company Kuri & Associados",
     "destaque_mes": "V4 Company Kuri & Associados",
-    "recebido": 462954.6699999999,
+    "recebido": 462954.67,
     "provisionado": 627810.47,
-    "realizado": 0.7374115152937796,
-    "dif": 164855.80000000005,
+    "realizado": 0.7374115152937797,
+    "dif": 164855.8,
     "meta_hoje": 568163.16,
-    "realizado_hoje": 0.8148269768141952
+    "realizado_hoje": 0.8148269768141954
   },
   {
     "rank": 6,
@@ -76,24 +76,24 @@
     "regional": "SP1",
     "destaque_hoje": "V4 Company JMolleto & Co.",
     "destaque_mes": "V4 Company JMolleto & Co.",
-    "recebido": 2908251.5999999987,
+    "recebido": 2908251.599999999,
     "provisionado": 4106786.67,
-    "realizado": 0.7081574558631746,
-    "dif": 1198535.0700000012,
+    "realizado": 0.7081574558631747,
+    "dif": 1198535.0700000008,
     "meta_hoje": 3724933.59,
-    "realizado_hoje": 0.7807526039679002
+    "realizado_hoje": 0.7807526039679004
   },
   {
     "rank": 8,
     "regional": "SC",
     "destaque_hoje": "V4 Company Kuerten Ávila & Associados",
     "destaque_mes": "V4 Company Kuerten Ávila & Associados",
-    "recebido": 1614305.9899999998,
+    "recebido": 1614305.9900000002,
     "provisionado": 2341783.98,
-    "realizado": 0.6893488057766967,
-    "dif": 727477.9900000002,
+    "realizado": 0.6893488057766969,
+    "dif": 727477.9899999998,
     "meta_hoje": 2166935.99,
-    "realizado_hoje": 0.7449717008022926
+    "realizado_hoje": 0.7449717008022928
   },
   {
     "rank": 9,
@@ -112,24 +112,24 @@
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 1419594.3800000004,
+    "recebido": 1419594.38,
     "provisionado": 2159537.97,
-    "realizado": 0.6573602315498996,
-    "dif": 739943.5899999999,
+    "realizado": 0.6573602315498994,
+    "dif": 739943.5900000003,
     "meta_hoje": 2018175.35,
-    "realizado_hoje": 0.7034048751016606
+    "realizado_hoje": 0.7034048751016604
   },
   {
     "rank": 11,
     "regional": "NE",
     "destaque_hoje": "V4 Company MS & Co",
     "destaque_mes": "V4 Company MS & Co",
-    "recebido": 1376517.6799999995,
+    "recebido": 1376517.6799999992,
     "provisionado": 2099913.84,
-    "realizado": 0.6555115042243826,
-    "dif": 723396.1600000004,
+    "realizado": 0.6555115042243825,
+    "dif": 723396.1600000006,
     "meta_hoje": 1968861.56,
-    "realizado_hoje": 0.6991439662217792
+    "realizado_hoje": 0.6991439662217791
   },
   {
     "rank": 12,
