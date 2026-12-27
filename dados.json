@@ -40,12 +40,12 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 883519.5899999999,
+    "recebido": 883519.59,
     "provisionado": 1158269.36,
-    "realizado": 0.7627928532962314,
-    "dif": 274749.77000000025,
+    "realizado": 0.7627928532962315,
+    "dif": 274749.77000000014,
     "meta_hoje": 1079227.95,
-    "realizado_hoje": 0.818658921870954
+    "realizado_hoje": 0.8186589218709541
   },
   {
     "rank": 5,
@@ -64,24 +64,24 @@
     "regional": "RJ",
     "destaque_hoje": "V4 Company ALPS & Co.",
     "destaque_mes": "V4 Company ALPS & Co.",
-    "recebido": 1405879.5000000002,
+    "recebido": 1405879.5,
     "provisionado": 1914243.69,
-    "realizado": 0.7344307871272128,
-    "dif": 508364.1899999997,
+    "realizado": 0.7344307871272127,
+    "dif": 508364.18999999994,
     "meta_hoje": 1773440.59,
-    "realizado_hoje": 0.7927412442950796
+    "realizado_hoje": 0.7927412442950795
   },
   {
     "rank": 7,
     "regional": "SP1",
     "destaque_hoje": "V4 Company JMolleto & Co.",
     "destaque_mes": "V4 Company JMolleto & Co.",
-    "recebido": 2940168.2500000005,
+    "recebido": 2940168.25,
     "provisionado": 4124065.45,
-    "realizado": 0.7129295802034374,
-    "dif": 1183897.1999999997,
+    "realizado": 0.7129295802034373,
+    "dif": 1183897.2000000002,
     "meta_hoje": 3803531.55,
-    "realizado_hoje": 0.7730100858503463
+    "realizado_hoje": 0.7730100858503461
   },
   {
     "rank": 8,
@@ -112,12 +112,12 @@
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 1419594.3800000001,
+    "recebido": 1419594.38,
     "provisionado": 2158026.68,
-    "realizado": 0.6578205882051468,
-    "dif": 738432.3,
+    "realizado": 0.6578205882051467,
+    "dif": 738432.3000000003,
     "meta_hoje": 2093053.37,
-    "realizado_hoje": 0.6782408897676604
+    "realizado_hoje": 0.6782408897676603
   },
   {
     "rank": 11,
