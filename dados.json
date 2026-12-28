@@ -28,24 +28,24 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 883519.5899999999,
+    "recebido": 883519.5899999996,
     "provisionado": 1148861.83,
-    "realizado": 0.769039032309046,
-    "dif": 265342.2400000002,
+    "realizado": 0.7690390323090459,
+    "dif": 265342.24000000046,
     "meta_hoje": 1103783.39,
-    "realizado_hoje": 0.8004465350760532
+    "realizado_hoje": 0.800446535076053
   },
   {
     "rank": 4,
     "regional": "MG1",
     "destaque_hoje": "V4 Company SBN & Co.",
     "destaque_mes": "V4 Company SBN & Co.",
-    "recebido": 2444480.870000001,
+    "recebido": 2444480.8700000006,
     "provisionado": 3213688.15,
-    "realizado": 0.7606465705143174,
-    "dif": 769207.2799999989,
+    "realizado": 0.7606465705143172,
+    "dif": 769207.2799999993,
     "meta_hoje": 3147079.97,
-    "realizado_hoje": 0.776745711358584
+    "realizado_hoje": 0.7767457113585837
   },
   {
     "rank": 5,
@@ -88,48 +88,48 @@
     "regional": "SC",
     "destaque_hoje": "V4 Company Kuerten Ávila & Associados",
     "destaque_mes": "V4 Company Kuerten Ávila & Associados",
-    "recebido": 1623823.1900000002,
+    "recebido": 1623823.1899999997,
     "provisionado": 2335700.65,
-    "realizado": 0.6952188800392722,
-    "dif": 711877.4599999997,
+    "realizado": 0.695218880039272,
+    "dif": 711877.4600000002,
     "meta_hoje": 2257081.43,
-    "realizado_hoje": 0.7194349164442863
+    "realizado_hoje": 0.719434916444286
   },
   {
     "rank": 9,
     "regional": "MG2",
     "destaque_hoje": "V4 Company Menezes & Co.",
     "destaque_mes": "V4 Company Menezes & Co.",
-    "recebido": 702690.4300000002,
+    "recebido": 702690.43,
     "provisionado": 1041514.82,
-    "realizado": 0.6746811629622325,
-    "dif": 338824.3899999998,
+    "realizado": 0.6746811629622324,
+    "dif": 338824.3899999999,
     "meta_hoje": 1021343.22,
-    "realizado_hoje": 0.6880061630996094
+    "realizado_hoje": 0.6880061630996093
   },
   {
     "rank": 10,
     "regional": "NE",
     "destaque_hoje": "V4 Company Venturini & Associados",
     "destaque_mes": "V4 Company Venturini & Associados",
-    "recebido": 1376517.6799999995,
+    "recebido": 1376517.6799999992,
     "provisionado": 2066757.69,
-    "realizado": 0.6660276077163161,
-    "dif": 690240.0100000005,
+    "realizado": 0.666027607716316,
+    "dif": 690240.0100000007,
     "meta_hoje": 1995381.14,
-    "realizado_hoje": 0.6898520049157123
+    "realizado_hoje": 0.6898520049157122
   },
   {
     "rank": 11,
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 1419594.3799999987,
+    "recebido": 1419594.3800000001,
     "provisionado": 2139228.2,
-    "realizado": 0.6636011903732377,
-    "dif": 719633.8200000015,
+    "realizado": 0.6636011903732384,
+    "dif": 719633.8200000001,
     "meta_hoje": 2106203.7,
-    "realizado_hoje": 0.6740062131692194
+    "realizado_hoje": 0.67400621316922
   },
   {
     "rank": 12,
