@@ -4,12 +4,12 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Oliveira Gasparetto & Co.",
     "destaque_mes": "V4 Company Oliveira Gasparetto & Co.",
-    "recebido": 2426069.68,
+    "recebido": 2426069.6799999997,
     "provisionado": 3011628.57,
-    "realizado": 0.8055673611835872,
-    "dif": 585558.8899999997,
+    "realizado": 0.8055673611835871,
+    "dif": 585558.8900000001,
     "meta_hoje": 2866747.06,
-    "realizado_hoje": 0.8462796435204158
+    "realizado_hoje": 0.8462796435204156
   },
   {
     "rank": 2,
@@ -28,12 +28,12 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 883519.59,
+    "recebido": 883519.5899999999,
     "provisionado": 1148861.83,
-    "realizado": 0.7690390323090461,
-    "dif": 265342.2400000001,
+    "realizado": 0.769039032309046,
+    "dif": 265342.2400000002,
     "meta_hoje": 1103783.39,
-    "realizado_hoje": 0.8004465350760533
+    "realizado_hoje": 0.8004465350760532
   },
   {
     "rank": 4,
@@ -52,12 +52,12 @@
     "regional": "PR",
     "destaque_hoje": "V4 Company Kuri & Associados",
     "destaque_mes": "V4 Company Kuri & Associados",
-    "recebido": 467457.1399999999,
+    "recebido": 467457.14,
     "provisionado": 626313.51,
-    "realizado": 0.7463628558802762,
-    "dif": 158856.3700000001,
+    "realizado": 0.7463628558802763,
+    "dif": 158856.37,
     "meta_hoje": 607864.96,
-    "realizado_hoje": 0.7690147824937958
+    "realizado_hoje": 0.7690147824937961
   },
   {
     "rank": 6,
@@ -76,36 +76,36 @@
     "regional": "SP1",
     "destaque_hoje": "V4 Company JMolleto & Co.",
     "destaque_mes": "V4 Company JMolleto & Co.",
-    "recebido": 2950593,
+    "recebido": 2950593.0000000005,
     "provisionado": 4117113.22,
-    "realizado": 0.7166654989390843,
-    "dif": 1166520.2200000002,
+    "realizado": 0.7166654989390844,
+    "dif": 1166520.2199999997,
     "meta_hoje": 3984717.59,
-    "realizado_hoje": 0.7404773194980676
+    "realizado_hoje": 0.7404773194980677
   },
   {
     "rank": 8,
     "regional": "SC",
     "destaque_hoje": "V4 Company Kuerten Ávila & Associados",
     "destaque_mes": "V4 Company Kuerten Ávila & Associados",
-    "recebido": 1623823.1900000004,
+    "recebido": 1623823.1899999997,
     "provisionado": 2335700.65,
-    "realizado": 0.6952188800392723,
-    "dif": 711877.4599999995,
+    "realizado": 0.695218880039272,
+    "dif": 711877.4600000002,
     "meta_hoje": 2257081.43,
-    "realizado_hoje": 0.7194349164442864
+    "realizado_hoje": 0.719434916444286
   },
   {
     "rank": 9,
     "regional": "MG2",
     "destaque_hoje": "V4 Company Menezes & Co.",
     "destaque_mes": "V4 Company Menezes & Co.",
-    "recebido": 702690.4300000002,
+    "recebido": 702690.43,
     "provisionado": 1041514.82,
-    "realizado": 0.6746811629622325,
-    "dif": 338824.3899999998,
+    "realizado": 0.6746811629622324,
+    "dif": 338824.3899999999,
     "meta_hoje": 1021343.22,
-    "realizado_hoje": 0.6880061630996094
+    "realizado_hoje": 0.6880061630996093
   },
   {
     "rank": 10,
@@ -124,23 +124,23 @@
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 1419594.3800000001,
+    "recebido": 1419594.3799999994,
     "provisionado": 2139228.2,
-    "realizado": 0.6636011903732384,
-    "dif": 719633.8200000001,
+    "realizado": 0.6636011903732381,
+    "dif": 719633.8200000008,
     "meta_hoje": 2106203.7,
-    "realizado_hoje": 0.67400621316922
+    "realizado_hoje": 0.6740062131692197
   },
   {
     "rank": 12,
     "regional": "SP3",
     "destaque_hoje": "V4 Company Assis & Co",
     "destaque_mes": "V4 Company Assis & Co",
-    "recebido": 1974841.519999999,
+    "recebido": 1974841.5199999989,
     "provisionado": 2978302.22,
     "realizado": 0.6630762676596329,
-    "dif": 1003460.7000000011,
+    "dif": 1003460.7000000014,
     "meta_hoje": 2850608.04,
-    "realizado_hoje": 0.6927790465363309
+    "realizado_hoje": 0.6927790465363308
   }
 ]
