@@ -4,12 +4,12 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Oliveira Gasparetto & Co.",
     "destaque_mes": "V4 Company Oliveira Gasparetto & Co.",
-    "recebido": 2426069.68,
+    "recebido": 2426069.6799999997,
     "provisionado": 3011628.57,
-    "realizado": 0.8055673611835872,
-    "dif": 585558.8899999997,
+    "realizado": 0.8055673611835871,
+    "dif": 585558.8900000001,
     "meta_hoje": 2866747.06,
-    "realizado_hoje": 0.8462796435204158
+    "realizado_hoje": 0.8462796435204156
   },
   {
     "rank": 2,
@@ -28,12 +28,12 @@
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 883519.5899999997,
+    "recebido": 883519.59,
     "provisionado": 1148861.83,
-    "realizado": 0.769039032309046,
-    "dif": 265342.24000000034,
+    "realizado": 0.7690390323090461,
+    "dif": 265342.2400000001,
     "meta_hoje": 1103783.39,
-    "realizado_hoje": 0.8004465350760531
+    "realizado_hoje": 0.8004465350760533
   },
   {
     "rank": 4,
@@ -64,12 +64,12 @@
     "regional": "RJ",
     "destaque_hoje": "V4 Company ALPS & Co.",
     "destaque_mes": "V4 Company ALPS & Co.",
-    "recebido": 1405879.5000000002,
+    "recebido": 1405879.5,
     "provisionado": 1911016.71,
-    "realizado": 0.7356709612444992,
-    "dif": 505137.20999999973,
+    "realizado": 0.735670961244499,
+    "dif": 505137.20999999996,
     "meta_hoje": 1827485.54,
-    "realizado_hoje": 0.7692971950957271
+    "realizado_hoje": 0.769297195095727
   },
   {
     "rank": 7,
@@ -112,35 +112,35 @@
     "regional": "NE",
     "destaque_hoje": "V4 Company Venturini & Associados",
     "destaque_mes": "V4 Company Venturini & Associados",
-    "recebido": 1376517.6799999995,
+    "recebido": 1376517.6799999997,
     "provisionado": 2066757.69,
-    "realizado": 0.6660276077163161,
-    "dif": 690240.0100000005,
+    "realizado": 0.6660276077163162,
+    "dif": 690240.0100000002,
     "meta_hoje": 1995381.14,
-    "realizado_hoje": 0.6898520049157123
+    "realizado_hoje": 0.6898520049157124
   },
   {
     "rank": 11,
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 1419594.38,
+    "recebido": 1419594.3800000004,
     "provisionado": 2139228.2,
-    "realizado": 0.6636011903732383,
-    "dif": 719633.8200000003,
+    "realizado": 0.6636011903732385,
+    "dif": 719633.8199999998,
     "meta_hoje": 2106203.7,
-    "realizado_hoje": 0.6740062131692199
+    "realizado_hoje": 0.6740062131692202
   },
   {
     "rank": 12,
     "regional": "SP3",
     "destaque_hoje": "V4 Company Assis & Co",
     "destaque_mes": "V4 Company Assis & Co",
-    "recebido": 1974841.52,
+    "recebido": 1974841.5199999998,
     "provisionado": 2978302.22,
-    "realizado": 0.6630762676596332,
-    "dif": 1003460.7000000002,
+    "realizado": 0.6630762676596331,
+    "dif": 1003460.7000000004,
     "meta_hoje": 2850608.04,
-    "realizado_hoje": 0.6927790465363313
+    "realizado_hoje": 0.6927790465363312
   }
 ]
