@@ -28,36 +28,36 @@
     "regional": "RS",
     "destaque_hoje": "V4 Company Kessler & Co.",
     "destaque_mes": "V4 Company Kessler & Co.",
-    "recebido": 2824487.2199999997,
+    "recebido": 2824487.22,
     "provisionado": 3072838.54,
-    "realizado": 0.9191785325629246,
-    "dif": 248351.3200000003,
+    "realizado": 0.9191785325629248,
+    "dif": 248351.31999999983,
     "meta_hoje": 3072838.54,
-    "realizado_hoje": 0.9191785325629246
+    "realizado_hoje": 0.9191785325629248
   },
   {
     "rank": 4,
     "regional": "SP1",
     "destaque_hoje": "V4 Company JMolleto & Co.",
     "destaque_mes": "V4 Company JMolleto & Co.",
-    "recebido": 3731134.2300000004,
+    "recebido": 3731134.229999999,
     "provisionado": 4146050.17,
-    "realizado": 0.8999250074197729,
-    "dif": 414915.9399999995,
+    "realizado": 0.8999250074197725,
+    "dif": 414915.9400000009,
     "meta_hoje": 4146050.17,
-    "realizado_hoje": 0.8999250074197729
+    "realizado_hoje": 0.8999250074197725
   },
   {
     "rank": 5,
     "regional": "MG1",
     "destaque_hoje": "V4 Company SBN & Co.",
     "destaque_mes": "V4 Company SBN & Co.",
-    "recebido": 2857877.9900000007,
+    "recebido": 2857877.9899999998,
     "provisionado": 3316711.53,
-    "realizado": 0.8616601004188027,
-    "dif": 458833.5399999991,
+    "realizado": 0.8616601004188025,
+    "dif": 458833.54000000004,
     "meta_hoje": 3316711.53,
-    "realizado_hoje": 0.8616601004188027
+    "realizado_hoje": 0.8616601004188025
   },
   {
     "rank": 6,
@@ -76,36 +76,36 @@
     "regional": "RJ",
     "destaque_hoje": "V4 Company ALPS & Co.",
     "destaque_mes": "V4 Company ALPS & Co.",
-    "recebido": 1511694.8800000001,
+    "recebido": 1511694.88,
     "provisionado": 1823387.95,
-    "realizado": 0.8290582813163815,
-    "dif": 311693.06999999983,
+    "realizado": 0.8290582813163814,
+    "dif": 311693.07000000007,
     "meta_hoje": 1823387.95,
-    "realizado_hoje": 0.8290582813163815
+    "realizado_hoje": 0.8290582813163814
   },
   {
     "rank": 8,
     "regional": "NUNES",
     "destaque_hoje": "V4 Company Nunes & Associados",
     "destaque_mes": "V4 Company Nunes & Associados",
-    "recebido": 962810.1699999999,
+    "recebido": 962810.1699999998,
     "provisionado": 1162591.51,
-    "realizado": 0.8281586109294742,
-    "dif": 199781.34000000008,
+    "realizado": 0.8281586109294741,
+    "dif": 199781.3400000002,
     "meta_hoje": 1162591.51,
-    "realizado_hoje": 0.8281586109294742
+    "realizado_hoje": 0.8281586109294741
   },
   {
     "rank": 9,
     "regional": "NE",
     "destaque_hoje": "V4 Company Venturini & Associados",
     "destaque_mes": "V4 Company Venturini & Associados",
-    "recebido": 1728616.8399999992,
+    "recebido": 1728616.839999999,
     "provisionado": 2121505.72,
-    "realizado": 0.8148065893501334,
-    "dif": 392888.88000000105,
+    "realizado": 0.8148065893501333,
+    "dif": 392888.8800000013,
     "meta_hoje": 2121505.72,
-    "realizado_hoje": 0.8148065893501334
+    "realizado_hoje": 0.8148065893501333
   },
   {
     "rank": 10,
@@ -124,23 +124,23 @@
     "regional": "MG2",
     "destaque_hoje": "V4 Company Canovas Mendes & Associados & Co.",
     "destaque_mes": "V4 Company Canovas Mendes & Associados & Co.",
-    "recebido": 831089.4600000002,
+    "recebido": 831089.4600000001,
     "provisionado": 1021417.15,
-    "realizado": 0.8136631150162303,
-    "dif": 190327.68999999983,
+    "realizado": 0.8136631150162302,
+    "dif": 190327.68999999994,
     "meta_hoje": 1021417.15,
-    "realizado_hoje": 0.8136631150162303
+    "realizado_hoje": 0.8136631150162302
   },
   {
     "rank": 12,
     "regional": "COLLI",
     "destaque_hoje": "V4 Company Colli & Associados",
     "destaque_mes": "V4 Company Colli & Associados",
-    "recebido": 1715683.0399999996,
+    "recebido": 1715683.04,
     "provisionado": 2329943.28,
-    "realizado": 0.7363625778907372,
-    "dif": 614260.2400000002,
+    "realizado": 0.7363625778907374,
+    "dif": 614260.2399999998,
     "meta_hoje": 2329943.28,
-    "realizado_hoje": 0.7363625778907372
+    "realizado_hoje": 0.7363625778907374
   }
 ]
